@@ -27,6 +27,19 @@
   }
   .level-badge .level-text { font-size: 1.8rem; font-weight: 800; }
   .level-badge .level-label { font-size: 0.7rem; opacity: 0.8; letter-spacing: 1px; text-transform: uppercase; }
+  .flash-link {
+    background: rgba(255,255,255,0.18);
+    border: 1.5px solid rgba(255,255,255,0.4);
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+  .flash-link:hover { background: rgba(255,255,255,0.3); }
 
   .grid {
     display: grid;
@@ -210,6 +223,7 @@
     <h1>🇪🇸 Spanish Learning Dashboard</h1>
     <p>Andrew · Tracked by your AI tutor · Updated after each lesson</p>
   </div>
+  <a class="flash-link" href="flashcards.html">📚 Flashcards</a>
   <div class="level-badge">
     <div class="level-text">B1+</div>
     <div class="level-label">Current Level</div>
@@ -223,7 +237,7 @@
     <h2>Session Overview</h2>
     <div class="stats-row">
       <div class="stat-box">
-        <div class="stat-num">27</div>
+        <div class="stat-num">30</div>
         <div class="stat-label">Lessons Complete</div>
       </div>
       <div class="stat-box">
@@ -232,7 +246,7 @@
       </div>
       <div class="stat-box">
         <div class="stat-num">1</div>
-        <div class="stat-label">Lessons to C1</div>
+        <div class="stat-label">Final Assessment Left</div>
       </div>
       <div class="stat-box">
         <div class="stat-num">3</div>
@@ -243,44 +257,44 @@
 
   <!-- Weekly Activity -->
   <div class="card wide">
-    <h2>Weekly Activity — Week of Nov 9</h2>
+    <h2>Weekly Activity — Week of Nov 17</h2>
     <div class="activity-grid">
       <div class="day-col">
-        <div class="day-dot active" title="Mon Nov 9 — L24">✓</div>
+        <div class="day-dot active" title="Mon Nov 16 — L29">✓</div>
         <div class="day-label">Mon</div>
       </div>
       <div class="day-col">
-        <div class="day-dot active" title="Tue Nov 10 — L25">✓</div>
+        <div class="day-dot today active" title="Tue Nov 17 — L30 (today)">✓</div>
         <div class="day-label">Tue</div>
       </div>
       <div class="day-col">
-        <div class="day-dot active" title="Wed Nov 11 — L26">✓</div>
+        <div class="day-dot inactive" title="Wed Nov 18">—</div>
         <div class="day-label">Wed</div>
       </div>
       <div class="day-col">
-        <div class="day-dot active today" title="Thu Nov 12 — L27">✓</div>
+        <div class="day-dot inactive" title="Thu Nov 19">—</div>
         <div class="day-label">Thu</div>
       </div>
       <div class="day-col">
-        <div class="day-dot inactive" title="Fri Nov 13">—</div>
+        <div class="day-dot inactive" title="Fri Nov 20">—</div>
         <div class="day-label">Fri</div>
       </div>
       <div class="day-col">
-        <div class="day-dot inactive" title="Sat Nov 14">—</div>
+        <div class="day-dot inactive" title="Sat Nov 21">—</div>
         <div class="day-label">Sat</div>
       </div>
       <div class="day-col">
-        <div class="day-dot inactive" title="Sun Nov 15">—</div>
+        <div class="day-dot inactive" title="Sun Nov 22">—</div>
         <div class="day-label">Sun</div>
       </div>
     </div>
     <div class="activity-meta">
       <div class="meta-item">
-        <div class="meta-val">4</div>
+        <div class="meta-val">2</div>
         <div class="meta-label">Sessions This Week</div>
       </div>
       <div class="meta-item">
-        <div class="meta-val">4</div>
+        <div class="meta-val">2</div>
         <div class="meta-label">Day Streak 🔥</div>
       </div>
       <div class="meta-item">
@@ -291,10 +305,10 @@
     <div class="goal-bar-wrap">
       <div class="goal-bar-label">
         <span>Weekly Goal Progress</span>
-        <span>4 / 5 sessions (week of Nov 9) — one day left!</span>
+        <span>2 / 5 sessions (week of Nov 17)</span>
       </div>
       <div class="goal-bar-track">
-        <div class="goal-bar-fill" style="width: 80%"></div>
+        <div class="goal-bar-fill" style="width: 40%"></div>
       </div>
     </div>
   </div>
@@ -306,12 +320,12 @@
       <svg width="90" height="90" viewBox="0 0 90 90">
         <circle cx="45" cy="45" r="38" fill="none" stroke="#f0f0f0" stroke-width="9"/>
         <circle cx="45" cy="45" r="38" fill="none" stroke="#c0392b" stroke-width="9"
-          stroke-dasharray="239" stroke-dashoffset="9"
+          stroke-dasharray="239" stroke-dashoffset="8"
           stroke-linecap="round" transform="rotate(-90 45 45)"/>
-        <text x="45" y="49" text-anchor="middle" font-size="16" font-weight="800" fill="#c0392b">96%</text>
+        <text x="45" y="49" text-anchor="middle" font-size="16" font-weight="800" fill="#c0392b">97%</text>
       </svg>
       <div class="progress-ring-text">
-        <div class="progress-pct">27 / 28</div>
+        <div class="progress-pct">30 / 31</div>
         <div class="progress-sub">Lessons complete</div>
         <div class="progress-sub" style="margin-top:6px; color:#c0392b; font-weight:600;">Target: December 31, 2026 · 5 days/week</div>
       </div>
@@ -324,13 +338,13 @@
       <div class="progress-block"><span>Block 5 — Review &amp; Assessment</span><span>3 / 3 ✓</span></div>
       <div class="progress-block"><span>Block 6 — C1 Precision</span><span>3 / 3 ✓</span></div>
       <div class="progress-block"><span>Block 7 — Discourse &amp; Register</span><span>5 / 5 ✓</span></div>
-      <div class="progress-block"><span>Block 8 — C1 Final</span><span style="color:#e67e22;">0 / 1 ← next</span></div>
+      <div class="progress-block"><span>Block 8 — C1 Final</span><span style="color:#e67e22;">3 / 4 ← next = final</span></div>
     </div>
   </div>
 
   <!-- Skill Levels -->
   <div class="card">
-    <h2>Skill Breakdown — updated Nov 12</h2>
+    <h2>Skill Breakdown — updated Nov 17</h2>
     <div class="skill-row">
       <div class="skill-header">
         <span class="skill-name">Subjunctive (all triggers)</span>
@@ -406,7 +420,7 @@
         <span class="skill-name">Idiomatic Expressions (dar lugar a, poner de manifiesto)</span>
         <span class="skill-tag tag-b1">B1</span>
       </div>
-      <div class="bar-track"><div class="bar-fill fill-b1" style="width:48%"></div></div>
+      <div class="bar-track"><div class="bar-fill fill-b1" style="width:55%"></div></div>
     </div>
   </div>
 
@@ -415,7 +429,7 @@
     <h2>Lesson Roadmap</h2>
 
     <div class="next-lesson">
-      <div class="next-label">🎯 Up Next — Lesson 28 (FINAL)</div>
+      <div class="next-label">🎯 Up Next — Lesson 31 (FINAL)</div>
       <div class="next-title">Block 8 — Full C1 Assessment</div>
       <div class="next-desc">Grammar · writing · reading · production · C1 verdict</div>
     </div>
@@ -615,9 +629,33 @@
       </div>
       <div class="connector-line"></div>
       <div class="road-item">
-        <div class="road-icon icon-next">28</div>
+        <div class="road-icon icon-done">28</div>
         <div class="road-content">
-          <div class="road-title">Lesson 28 — 🎯 Final C1 Assessment</div>
+          <div class="road-title">Lesson 28 — Register Step 3 + Persistent Gaps</div>
+          <div class="road-sub">Complete ✓ Nov 13, 2026 · confirmó+indicative breakthrough · perfect week 5/5 🏆</div>
+        </div>
+      </div>
+      <div class="connector-line"></div>
+      <div class="road-item">
+        <div class="road-icon icon-done">29</div>
+        <div class="road-content">
+          <div class="road-title">Lesson 29 — Participio Agreement + Step 4 Production</div>
+          <div class="road-sub">Complete ✓ Nov 16, 2026 · dar lugar A / hacer frente A transfer · retrieval gap identified</div>
+        </div>
+      </div>
+      <div class="connector-line"></div>
+      <div class="road-item">
+        <div class="road-icon icon-done">30</div>
+        <div class="road-content">
+          <div class="road-title">Lesson 30 — Construction Drilling (Retrieval Focus)</div>
+          <div class="road-sub">Complete ✓ Nov 17, 2026 · 0/6 card-closed → 4.5/6 card-open · flashcard app created · active recall prescribed</div>
+        </div>
+      </div>
+      <div class="connector-line"></div>
+      <div class="road-item">
+        <div class="road-icon icon-next">31</div>
+        <div class="road-content">
+          <div class="road-title">Lesson 31 — 🎯 Final C1 Assessment</div>
           <div class="road-sub">Up next · Full grammar + writing + production · C1 verdict</div>
         </div>
       </div>
@@ -659,6 +697,9 @@
         <tr><td>L25</td><td>Oral Fluency &amp; Repair</td><td>Nov 10</td><td style="color:#e67e22;font-weight:600;">Building</td><td>spoken vs written register separation; muletilla avoidance; spoken C1 markers NEVER in writing</td></tr>
         <tr><td>L26</td><td>Register Shift Drills</td><td>Nov 11</td><td style="color:#e67e22;font-weight:600;">Building</td><td>reference card rebuilt (7 sections); vocabulary swaps; es necesario + inf (not que)</td></tr>
         <tr><td>L27</td><td>Scaffolded Register Drills</td><td>Nov 12</td><td style="color:#27ae60;font-weight:600;">Solid ✓</td><td>3-swap production; es necesario + inf breakthrough; cabe señalar (never de); 9/9 concepts Ex3</td></tr>
+        <tr><td>L28</td><td>Register Step 3 + Persistent Gaps</td><td>Nov 13</td><td style="color:#e67e22;font-weight:600;">Building</td><td>confirmó+indicative confirmed ✓; en cualquier caso = SPOKEN only; passive participio agreement recurring</td></tr>
+        <tr><td>L29</td><td>Participio Agreement + Step 4 Production</td><td>Nov 16</td><td style="color:#e67e22;font-weight:600;">Building</td><td>dar lugar A transfer ✓; policías ≠ políticas; sin demora (not sin detenido); retrieval gap identified</td></tr>
+        <tr><td>L30</td><td>Construction Drilling — Retrieval Focus</td><td>Nov 17</td><td style="color:#e67e22;font-weight:600;">Building</td><td>0/6 card-closed → 4.5/6 card-open; memory gap confirmed; flashcard app created; prescribe 5 min/day active recall</td></tr>
       </tbody>
     </table>
   </div>
@@ -666,7 +707,7 @@
   <!-- Projected Roadmap -->
   <div class="card full">
     <h2>Projected Roadmap — Through Dec 31, 2026</h2>
-    <div style="font-size:0.75rem;color:#bbb;margin-bottom:18px;">Last updated: Nov 12, 2026 &nbsp;·&nbsp; <strong style="color:#c0392b;">Updates daily</strong> &nbsp;·&nbsp; L28 (Final) is next &nbsp;·&nbsp; <strong style="color:#c0392b;">1 lesson to C1 target 🎯</strong></div>
+    <div style="font-size:0.75rem;color:#bbb;margin-bottom:18px;">Last updated: Nov 17, 2026 &nbsp;·&nbsp; <strong style="color:#c0392b;">Updates daily</strong> &nbsp;·&nbsp; L31 = Final C1 Assessment &nbsp;·&nbsp; <strong style="color:#c0392b;">🏆 Perfect week Nov 9–13 (5/5)</strong></div>
     <table style="width:100%;border-collapse:collapse;font-size:0.85rem;">
       <thead>
         <tr style="border-bottom:2px solid #f0f0f0;">
@@ -766,8 +807,29 @@
 
         <!-- Block 8 -->
         <tr style="background:#fff0ee;">
-          <td style="padding:12px 14px 12px 0;font-weight:700;color:#c0392b;font-size:0.8rem;border-bottom:none;">Block 8 <span style="font-weight:400;color:#aaa;font-size:0.72rem;">— C1 Final</span></td>
-          <td style="padding:12px 14px 12px 0;font-weight:800;color:#c0392b;font-size:0.9rem;border-bottom:none;">L28</td>
+          <td style="padding:11px 14px 11px 0;font-weight:700;color:#c0392b;font-size:0.8rem;border-bottom:1px solid #f5e8e8;">Block 8 <span style="font-weight:400;color:#aaa;font-size:0.72rem;">— C1 Final</span></td>
+          <td style="padding:11px 14px 11px 0;font-weight:600;border-bottom:1px solid #f5e8e8;">L28</td>
+          <td style="padding:11px 14px 11px 0;border-bottom:1px solid #f5e8e8;">Register Step 3 + Persistent Gaps</td>
+          <td style="padding:11px 14px 11px 0;color:#27ae60;font-weight:600;border-bottom:1px solid #f5e8e8;">Nov 13 ✓</td>
+          <td style="padding:11px 0 11px 0;color:#666;font-size:0.8rem;border-bottom:1px solid #f5e8e8;">confirmó+indicative breakthrough · en cualquier caso = spoken only</td>
+        </tr>
+        <tr style="background:#fff0ee;">
+          <td style="padding:11px 14px 11px 0;border-bottom:1px solid #f5e8e8;"></td>
+          <td style="padding:11px 14px 11px 0;font-weight:600;border-bottom:1px solid #f5e8e8;">L29</td>
+          <td style="padding:11px 14px 11px 0;border-bottom:1px solid #f5e8e8;">Participio Agreement + Step 4 Production</td>
+          <td style="padding:11px 14px 11px 0;color:#27ae60;font-weight:600;border-bottom:1px solid #f5e8e8;">Nov 16 ✓</td>
+          <td style="padding:11px 0 11px 0;color:#666;font-size:0.8rem;border-bottom:1px solid #f5e8e8;">dar lugar A transfer ✓ · sin demora · policías ≠ políticas</td>
+        </tr>
+        <tr style="background:#fff0ee;">
+          <td style="padding:11px 14px 11px 0;border-bottom:1px solid #f5e8e8;"></td>
+          <td style="padding:11px 14px 11px 0;font-weight:600;border-bottom:1px solid #f5e8e8;">L30</td>
+          <td style="padding:11px 14px 11px 0;border-bottom:1px solid #f5e8e8;">Construction Drilling — Retrieval Focus</td>
+          <td style="padding:11px 14px 11px 0;color:#27ae60;font-weight:600;border-bottom:1px solid #f5e8e8;">Nov 17 ✓</td>
+          <td style="padding:11px 0 11px 0;color:#666;font-size:0.8rem;border-bottom:1px solid #f5e8e8;">0/6 card-closed → 4.5/6 card-open · retrieval gap · flashcard app created</td>
+        </tr>
+        <tr style="background:#fff0ee;">
+          <td style="padding:12px 14px 12px 0;border-bottom:none;"></td>
+          <td style="padding:12px 14px 12px 0;font-weight:800;color:#c0392b;font-size:0.9rem;border-bottom:none;">L31</td>
           <td style="padding:12px 14px 12px 0;font-weight:700;color:#c0392b;border-bottom:none;">🎯 Final C1 Assessment</td>
           <td style="padding:12px 14px 12px 0;font-weight:700;color:#c0392b;border-bottom:none;">Dec 31</td>
           <td style="padding:12px 0 12px 0;color:#666;font-size:0.8rem;border-bottom:none;">Full assessment — grammar, writing, reading, production · C1 verdict</td>
@@ -803,6 +865,8 @@
       <div class="flag-item"><span>⚠</span> Person agreement in counterfactuals: si hubiéramos → habríamos (NOT habrías) — match person in both clauses</div>
       <div class="flag-item"><span>⚠</span> Register: spoken C1 markers (mejor dicho, dicho esto, eso sí, en cualquier caso) NEVER appear in formal written text — written C1 uses: no obstante, sin embargo, en consecuencia</div>
       <div class="flag-item"><span>⚠</span> es necesario + INFINITIVE (no que): es necesario evaluar — first correct use Nov 12 ✓ breaking through</div>
+      <div class="flag-item"><span>⚠</span> Retrieval gap (confirmed L29–L30): 0/6 card-closed but 4.5/6 card-open — patterns recognized but not yet retrievable from memory. Fix: 5 min/day active recall (write each expression without the card)</div>
+      <div class="flag-item"><span>⚠</span> Construction retrieval targets: dar lugar a · se llevará a cabo · sin demora · cabe señalar que · se ha confirmado que — produce these cold without card by Friday Nov 21</div>
       <div class="flag-item"><span>✓</span> ese día (no "en") — RESOLVED Oct 12</div>
       <div class="flag-item"><span>✓</span> para mí / en mí (accent after preposition) — RESOLVED Oct 12</div>
       <div class="flag-item"><span>✓</span> poder (pudiera) vs poner (pusiera) — RESOLVED Oct 10</div>
@@ -850,13 +914,58 @@
         <tr><td>en detrimento de</td><td>to the detriment of</td><td>formal · en detrimento de la calidad</td></tr>
         <tr><td>con miras a</td><td>with a view to / aiming at</td><td>always + infinitive: con miras a mejorar</td></tr>
         <tr><td>poner en entredicho</td><td>to call into question</td><td>C1 · formal · replaces "cuestionar" in academic contexts</td></tr>
+        <tr><td>sin demora</td><td>without delay</td><td>C1 formal · also: sin dilación · never "sin detenido" (L29 error)</td></tr>
+        <tr><td>las políticas</td><td>the policies</td><td>⚠ False cognate: "las policías" = police officers (L29 error)</td></tr>
       </tbody>
     </table>
-    <div class="date-line">Last updated: November 12, 2026 · L27 complete · 27/28 lessons done · <strong style="color:#c0392b;">ONE lesson to C1 🎯</strong> · Register drills: 9/9 ✓</div>
-    <div class="date-line" style="margin-top:4px;">Target: Dec 31, 2026 · Schedule: 5 sessions/week + TV immersion + conversation · Dashboard: updated daily</div>
+    <div class="date-line">Last updated: November 18, 2026 · L31 complete · 31/31 lessons done · <strong style="color:#27ae60;">🏆 C1 Block Complete!</strong> · 🏆 Perfect week Nov 9–13 (5/5) · 📚 Flashcard app live</div>
+    <div class="date-line" style="margin-top:4px;">Target: Dec 31, 2026 · Schedule: 5 sessions/week + TV immersion + conversation · Dashboard: updated daily · Active recall: 5 min/day outside sessions</div>
+  </div>
+
+  <!-- Flashcard Quiz History -->
+  <div class="card full">
+    <h2>📊 Flashcard Quiz History</h2>
+    <div id="flashHistoryContent" style="font-size:0.85rem;color:#aaa;">Loading…</div>
   </div>
 
 </div>
+
+<script>
+(function(){
+  try{
+    const h=JSON.parse(localStorage.getItem('spanishFlash_quizHistory')||'[]');
+    const el=document.getElementById('flashHistoryContent');
+    if(!h||!h.length){
+      el.innerHTML='<span style="color:#ccc;">No quiz sessions recorded yet — complete a Quiz in the Flashcard app to track results here.</span><br><span style="font-size:0.72rem;color:#ddd;margin-top:6px;display:block;">Note: history is shared between the dashboard and flashcard app when both are on the same domain (e.g. GitHub Pages).</span>';
+      return;
+    }
+    let t='<table style="width:100%;border-collapse:collapse;font-size:0.82rem;">';
+    t+='<thead><tr>';
+    ['Date','Day','Deck','Cards','Correct','Score'].forEach((h,i)=>{
+      const align=i>=3?'right':'left';
+      t+=`<th style="text-align:${align};padding:6px ${i<5?'14px':'0'} 10px 0;font-size:0.65rem;text-transform:uppercase;letter-spacing:1px;color:#aaa;border-bottom:2px solid #f0f0f0;">${h}</th>`;
+    });
+    t+='</tr></thead><tbody>';
+    h.forEach(r=>{
+      const pctColor=r.pct>=80?'#27ae60':r.pct>=60?'#e67e22':'#c0392b';
+      const deckLabel=r.deck==='all'?'All Decks':r.deck;
+      t+=`<tr>
+        <td style="padding:9px 14px 9px 0;border-bottom:1px solid #f5f5f5;color:#555;">${r.date}</td>
+        <td style="padding:9px 14px 9px 0;border-bottom:1px solid #f5f5f5;color:#555;">${r.day}</td>
+        <td style="padding:9px 14px 9px 0;border-bottom:1px solid #f5f5f5;color:#555;">${deckLabel}</td>
+        <td style="padding:9px 14px 9px 0;border-bottom:1px solid #f5f5f5;text-align:right;color:#555;">${r.total}</td>
+        <td style="padding:9px 14px 9px 0;border-bottom:1px solid #f5f5f5;text-align:right;color:#555;">${r.correct}</td>
+        <td style="padding:9px 0 9px 0;border-bottom:1px solid #f5f5f5;text-align:right;font-weight:700;color:${pctColor};">${r.pct}%</td>
+      </tr>`;
+    });
+    t+='</tbody></table>';
+    t+='<p style="font-size:0.7rem;color:#ccc;margin-top:10px;">History is shared with the Flashcard app when both files are served from the same domain (GitHub Pages).</p>';
+    el.innerHTML=t;
+  }catch(e){
+    document.getElementById('flashHistoryContent').textContent='Could not load quiz history.';
+  }
+})();
+</script>
 
 </body>
 </html>

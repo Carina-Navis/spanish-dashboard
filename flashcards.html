@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spanish C1 Flashcards — Andrew</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: #f4f1eb; color: #2d2d2d; min-height: 100vh; }
+
+header {
+  background: linear-gradient(135deg, #c0392b, #8e1a10);
+  color: white;
+  padding: 18px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+header h1 { font-size: 1.2rem; font-weight: 700; }
+header p { font-size: 0.78rem; opacity: 0.8; margin-top: 2px; }
+.header-links { display: flex; gap: 10px; align-items: center; }
+.dash-link {
+  background: rgba(255,255,255,0.18);
+  border: 1.5px solid rgba(255,255,255,0.4);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.dash-link:hover { background: rgba(255,255,255,0.3); }
+
+.mode-bar {
+  display: flex;
+  gap: 0;
+  padding: 16px 32px 0;
+  border-bottom: 2px solid #e8e3d8;
+  background: #f4f1eb;
+}
+.mode-btn {
+  padding: 10px 22px;
+  border: none;
+  background: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #999;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: all 0.2s;
+}
+.mode-btn.active { color: #c0392b; border-bottom-color: #c0392b; }
+.mode-btn:hover:not(.active) { color: #666; }
+
+.deck-bar {
+  display: flex;
+  gap: 8px;
+  padding: 16px 32px 0;
+  flex-wrap: wrap;
+}
+.deck-btn {
+  padding: 6px 15px;
+  border-radius: 20px;
+  border: 2px solid #ddd;
+  background: white;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s;
+  color: #666;
+}
+.deck-btn.active { border-color: #c0392b; background: #c0392b; color: white; }
+.deck-btn:hover:not(.active) { border-color: #c0392b; color: #c0392b; }
+
+.progress-bar-wrap {
+  padding: 12px 32px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.progress-track { flex: 1; height: 5px; background: #e0e0e0; border-radius: 10px; }
+.progress-fill { height: 5px; background: linear-gradient(90deg,#27ae60,#2ecc71); border-radius: 10px; transition: width 0.4s; }
+.progress-known { font-size: 0.72rem; color: #27ae60; font-weight: 700; white-space: nowrap; }
+.progress-total { font-size: 0.72rem; color: #aaa; white-space: nowrap; }
+
+/* ---- STUDY MODE ---- */
+#studyMode .main { display: flex; flex-direction: column; align-items: center; padding: 20px 20px 32px; }
+.card-counter { font-size: 0.78rem; color: #aaa; margin-bottom: 8px; }
+
+/* Flip card */
+.card-scene {
+  width: 560px; max-width: 100%; height: 220px;
+  perspective: 900px; cursor: pointer; margin-bottom: 20px;
+}
+.card-inner {
+  width: 100%; height: 100%;
+  position: relative; transform-style: preserve-3d;
+  transition: transform 0.42s ease;
+}
+.card-scene.flipped .card-inner { transform: rotateY(180deg); }
+.card-face {
+  position: absolute; width: 100%; height: 100%;
+  backface-visibility: hidden; border-radius: 14px;
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; padding: 24px;
+  box-shadow: 0 3px 16px rgba(0,0,0,0.09);
+}
+.card-front { background: white; }
+.card-back { background: linear-gradient(135deg,#fdf0ef,#fde8e8); transform: rotateY(180deg); border: 1.5px solid #f5c6c3; }
+.card-label { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 1.2px; color: #c0392b; font-weight: 700; margin-bottom: 8px; }
+.card-main { font-size: 1.25rem; font-weight: 700; text-align: center; color: #2d2d2d; line-height: 1.4; }
+.card-back .card-main { color: #c0392b; font-size: 1.4rem; }
+.card-sub { font-size: 0.77rem; color: #888; margin-top: 8px; text-align: center; line-height: 1.5; }
+.card-translation { font-size: 0.8rem; color: #555; margin-top: 6px; font-style: italic; text-align: center; }
+.card-example { font-size: 0.75rem; color: #777; margin-top: 8px; text-align: center; font-style: italic; line-height: 1.5; max-width: 400px; }
+.card-hint { font-size: 0.68rem; color: #ccc; margin-top: 12px; }
+.tag { display:inline-block; font-size:0.62rem; font-weight:700; padding:2px 9px; border-radius:20px; text-transform:uppercase; letter-spacing:0.8px; margin-top:8px; }
+.tag-construction { background:#d4e6f1; color:#1a5276; }
+.tag-vocab { background:#d5f5e3; color:#1a7a34; }
+.tag-register { background:#fdebd0; color:#9c5f00; }
+.tag-grammar { background:#fde8e8; color:#c0392b; }
+.tag-vocab-review { background:#e8d5f5; color:#6c3483; }
+
+/* MC card */
+.mc-card {
+  width: 560px; max-width: 100%;
+  background: white; border-radius: 14px; padding: 28px 28px 24px;
+  box-shadow: 0 3px 16px rgba(0,0,0,0.09); margin-bottom: 20px;
+}
+.mc-question { font-size: 1.1rem; font-weight: 700; text-align: center; color: #2d2d2d; line-height: 1.4; margin-bottom: 20px; }
+.mc-options { display: flex; flex-direction: column; gap: 10px; }
+.mc-opt {
+  width: 100%; padding: 12px 18px; border-radius: 10px;
+  border: 2px solid #e8e8e8; background: #fafafa;
+  font-size: 0.9rem; font-weight: 500; cursor: pointer;
+  text-align: left; transition: all 0.18s; color: #2d2d2d;
+}
+.mc-opt:hover:not(:disabled) { border-color: #c0392b; background: #fff5f5; }
+.mc-opt.correct { border-color: #27ae60; background: #f0fdf4; color: #1a7a34; }
+.mc-opt.wrong { border-color: #c0392b; background: #fff0ef; color: #c0392b; }
+.mc-opt.reveal-correct { border-color: #27ae60; background: #f0fdf4; color: #1a7a34; opacity: 0.7; }
+.mc-feedback {
+  margin-top: 16px; padding: 12px 16px; border-radius: 10px;
+  font-size: 0.85rem; line-height: 1.5; display: none;
+}
+.mc-feedback.show { display: block; }
+.mc-feedback.ok { background: #f0fdf4; border: 1px solid #a3e6b4; color: #1a5c2a; }
+.mc-feedback.bad { background: #fff0ef; border: 1px solid #f5c6c3; color: #8e1a10; }
+.mc-label { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 1px; color: #c0392b; font-weight: 700; margin-bottom: 8px; display: block; }
+
+/* Buttons */
+.btn-row { display: flex; gap: 10px; margin-bottom: 16px; }
+.btn {
+  padding: 10px 24px; border-radius: 10px; border: none;
+  font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: all 0.18s;
+}
+.btn-know { background: #27ae60; color: white; }
+.btn-know:hover { background: #219a52; }
+.btn-learn { background: #f0f0f0; color: #666; }
+.btn-learn:hover { background: #e0e0e0; }
+.btn-next { background: #c0392b; color: white; }
+.btn-next:hover { background: #a93226; }
+.btn-nav { background: white; color: #666; border: 2px solid #ddd; padding: 9px 18px; }
+.btn-nav:hover { border-color: #c0392b; color: #c0392b; }
+.btn-action { background: white; color: #c0392b; border: 2px solid #c0392b; padding: 9px 18px; }
+.btn-action:hover { background: #c0392b; color: white; }
+.btn-muted { background: white; color: #aaa; border: 2px solid #ddd; padding: 9px 18px; }
+.btn-muted:hover { border-color: #aaa; }
+
+.nav-row { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.btn-shuffle { background: white; color: #c0392b; border: 2px solid #c0392b; padding: 7px 16px; border-radius: 8px; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+.btn-shuffle:hover { background: #c0392b; color: white; }
+.btn-reset { background: white; color: #aaa; border: 2px solid #ddd; padding: 7px 16px; border-radius: 8px; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+.btn-reset:hover { border-color: #888; }
+.keyboard-hint { font-size: 0.68rem; color: #ccc; text-align: center; margin-top: 2px; }
+
+.all-done { text-align: center; padding: 40px; display: none; }
+.all-done h2 { font-size: 1.6rem; color: #27ae60; margin-bottom: 10px; }
+.all-done p { color: #666; margin-bottom: 20px; }
+
+/* ---- QUIZ MODE ---- */
+#quizMode { padding: 32px; max-width: 640px; margin: 0 auto; display: none; }
+.quiz-intro { text-align: center; }
+.quiz-intro h2 { font-size: 1.4rem; font-weight: 800; margin-bottom: 10px; color: #2d2d2d; }
+.quiz-intro p { color: #666; margin-bottom: 24px; font-size: 0.9rem; }
+.quiz-score-bar {
+  display: flex; gap: 20px; justify-content: center;
+  background: white; border-radius: 12px; padding: 16px 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07); margin-bottom: 24px;
+}
+.quiz-score-item { text-align: center; }
+.quiz-score-num { font-size: 1.8rem; font-weight: 800; color: #c0392b; line-height: 1; }
+.quiz-score-label { font-size: 0.68rem; color: #aaa; text-transform: uppercase; letter-spacing: 0.8px; margin-top: 4px; }
+#quizCard {
+  background: white; border-radius: 14px; padding: 28px;
+  box-shadow: 0 3px 16px rgba(0,0,0,0.09); margin-bottom: 20px;
+}
+.quiz-q { font-size: 1.1rem; font-weight: 700; text-align: center; margin-bottom: 20px; color: #2d2d2d; line-height: 1.4; }
+.quiz-reveal-wrap { text-align: center; margin: 16px 0; }
+.quiz-answer { font-size: 1.3rem; font-weight: 800; color: #c0392b; display: none; margin-bottom: 10px; }
+.quiz-answer-sub { font-size: 0.8rem; color: #888; display: none; margin-bottom: 16px; }
+.quiz-answer-translation { font-size: 0.82rem; color: #555; font-style: italic; display: none; margin-bottom: 10px; }
+/* Fill-in-blank quiz */
+.quiz-fill-input {
+  width:100%; padding:12px 16px; font-size:1rem;
+  border:2px solid #ddd; border-radius:10px; outline:none;
+  margin-bottom:10px; font-family:inherit; background:white;
+}
+.quiz-fill-input:focus { border-color:#c0392b; }
+.quiz-fill-input.correct-input { border-color:#27ae60 !important; background:#f0fdf4; color:#1a5c2a; font-weight:600; }
+.quiz-fill-input.wrong-input { border-color:#c0392b !important; background:#fff0ef; }
+.accent-keys { display:flex; gap:6px; justify-content:center; margin-bottom:12px; flex-wrap:wrap; }
+.accent-btn {
+  width:34px; height:34px; border:1.5px solid #ddd; border-radius:8px;
+  background:white; font-size:0.95rem; cursor:pointer; color:#666;
+  transition:all 0.15s;
+}
+.accent-btn:hover { border-color:#c0392b; color:#c0392b; }
+.quiz-status-ok { color:#27ae60; font-size:1rem; font-weight:700; margin-bottom:8px; }
+.quiz-status-bad { color:#c0392b; font-size:1rem; font-weight:700; margin-bottom:8px; }
+.quiz-self-rate { display: none; gap: 12px; justify-content: center; }
+.quiz-empty { text-align: center; padding: 40px; color: #888; }
+.quiz-empty h3 { font-size: 1.1rem; margin-bottom: 10px; color: #555; }
+.quiz-results { text-align: center; display: none; }
+.quiz-results h2 { font-size: 1.5rem; font-weight: 800; margin-bottom: 8px; }
+.quiz-pct { font-size: 3rem; font-weight: 800; color: #c0392b; margin: 16px 0; }
+
+/* ---- BROWSE MODE ---- */
+#browseMode { padding: 20px 32px 40px; display: none; }
+.browse-search { padding: 10px 16px; border: 2px solid #ddd; border-radius: 10px; font-size: 0.88rem; width: 100%; max-width: 400px; margin-bottom: 16px; outline: none; }
+.browse-search:focus { border-color: #c0392b; }
+.browse-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.browse-table th { text-align: left; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 1px; color: #aaa; padding: 8px 14px 10px 0; border-bottom: 2px solid #e8e8e8; font-weight: 600; }
+.browse-table td { padding: 10px 14px 10px 0; border-bottom: 1px solid #f5f5f5; vertical-align: top; }
+.browse-table tr:hover td { background: #fdf8f8; }
+.browse-front { font-weight: 600; color: #2d2d2d; }
+.browse-back { color: #c0392b; font-weight: 600; }
+.browse-sub { color: #aaa; font-size: 0.78rem; }
+.browse-deck { }
+.section-heading { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700; padding: 16px 0 6px; color: #999; }
+
+@media (max-width: 600px) {
+  .card-scene, .mc-card { max-width: 100%; }
+  header { flex-direction: column; gap: 10px; align-items: flex-start; }
+  .deck-bar { padding: 12px 16px 0; }
+  .mode-bar { padding: 12px 16px 0; }
+  #browseMode { padding: 16px; }
+  .browse-table th:nth-child(4), .browse-table td:nth-child(4) { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>🇪🇸 Spanish C1 Flashcards</h1>
+    <p>Andrew · 5 min/day active recall builds long-term memory</p>
+  </div>
+  <div class="header-links">
+    <a class="dash-link" href="index.html">📊 Dashboard</a>
+  </div>
+</header>
+
+<div class="mode-bar">
+  <button class="mode-btn active" onclick="setMode('study')">📖 Study</button>
+  <button class="mode-btn" onclick="setMode('quiz')">🎯 Quiz</button>
+  <button class="mode-btn" onclick="setMode('browse')">📋 Browse All</button>
+</div>
+
+<!-- STUDY MODE -->
+<div id="studyMode">
+  <div class="deck-bar" id="studyDeckBar">
+    <button class="deck-btn active" onclick="setDeck('all','study')">All Cards</button>
+    <button class="deck-btn" onclick="setDeck('construction','study')">🔧 Constructions</button>
+    <button class="deck-btn" onclick="setDeck('vocab','study')">📚 Vocab Swaps</button>
+    <button class="deck-btn" onclick="setDeck('register','study')">🎭 Register</button>
+    <button class="deck-btn" onclick="setDeck('grammar','study')">⚠️ Grammar Traps</button>
+    <button class="deck-btn" onclick="setDeck('vocab-review','study')">📖 Vocab Review</button>
+  </div>
+  <div class="progress-bar-wrap">
+    <div class="progress-track"><div class="progress-fill" id="studyFill" style="width:0%"></div></div>
+    <div class="progress-known" id="studyKnown">0 known</div>
+    <div class="progress-total" id="studyTotal">of 0</div>
+  </div>
+  <div class="main">
+    <div class="card-counter" id="studyCounter"></div>
+
+    <!-- Flip card (shown for type='flip') -->
+    <div class="card-scene" id="cardScene" onclick="flipCard()">
+      <div class="card-inner" id="cardInner">
+        <div class="card-face card-front">
+          <div class="card-label" id="frontLabel">English</div>
+          <div class="card-main" id="frontMain"></div>
+          <div class="card-sub" id="frontSub"></div>
+          <div class="card-hint">Click to reveal →</div>
+        </div>
+        <div class="card-face card-back">
+          <div class="card-label" id="backLabel">Spanish</div>
+          <div class="card-main" id="backMain"></div>
+          <div class="card-sub" id="backSub"></div>
+          <div class="card-translation" id="backTranslation"></div>
+          <div class="card-example" id="backExample"></div>
+          <div id="backTag"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MC card (shown for type='mc') -->
+    <div class="mc-card" id="mcCard" style="display:none">
+      <span class="mc-label" id="mcLabel"></span>
+      <div class="mc-question" id="mcQuestion"></div>
+      <div class="mc-options" id="mcOptions"></div>
+      <div class="mc-feedback" id="mcFeedback"></div>
+    </div>
+
+    <div class="btn-row" id="flipBtns">
+      <button class="btn btn-learn" onclick="markLearn()">Still Learning</button>
+      <button class="btn btn-know" onclick="markKnow()">Know It ✓</button>
+    </div>
+    <div class="btn-row" id="mcNextBtn" style="display:none">
+      <button class="btn btn-learn" onclick="markLearnMC()">Still Learning</button>
+      <button class="btn btn-next" onclick="markKnowMC()">Know It ✓ → Next</button>
+    </div>
+
+    <div class="nav-row">
+      <button class="btn btn-nav" onclick="prevCard()">← Prev</button>
+      <button class="btn-shuffle" onclick="shuffleDeck()">🔀 Shuffle</button>
+      <button class="btn-reset" onclick="resetKnown()">Reset Progress</button>
+      <button class="btn btn-nav" onclick="nextCard()">Next →</button>
+    </div>
+    <div class="keyboard-hint">Space = flip · → = next · ← = prev · K = know · L = still learning</div>
+
+    <div class="all-done" id="allDone">
+      <h2>🎉 Deck complete!</h2>
+      <p>You've marked all cards as known. Reset to practice again, or go test yourself in Quiz mode.</p>
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:12px;">
+        <button class="btn btn-action" onclick="setMode('quiz')">🎯 Quiz Mode</button>
+        <button class="btn btn-muted" onclick="resetKnown()">Reset & Restart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- QUIZ MODE -->
+<div id="quizMode">
+  <div class="quiz-intro" id="quizIntro">
+    <h2>🎯 Quiz Mode</h2>
+    <p>Tests only the cards you've marked <strong>Know It ✓</strong> in Study mode.<br>Use this to verify you've really got them locked in.</p>
+    <div class="quiz-score-bar" id="quizStats" style="margin-bottom:16px;"></div>
+    <div id="quizDeckBarWrap">
+      <div class="deck-bar" style="justify-content:center; padding:0 0 20px;">
+        <button class="deck-btn active" onclick="setDeck('all','quiz')">All</button>
+        <button class="deck-btn" onclick="setDeck('construction','quiz')">🔧 Constructions</button>
+        <button class="deck-btn" onclick="setDeck('vocab','quiz')">📚 Vocab Swaps</button>
+        <button class="deck-btn" onclick="setDeck('register','quiz')">🎭 Register</button>
+        <button class="deck-btn" onclick="setDeck('grammar','quiz')">⚠️ Grammar</button>
+        <button class="deck-btn" onclick="setDeck('vocab-review','quiz')">📖 Vocab</button>
+      </div>
+    </div>
+    <div id="quizEmpty" class="quiz-empty" style="display:none">
+      <h3>No cards marked as known yet</h3>
+      <p>Go to <strong>Study mode</strong> and mark cards as "Know It ✓" first, then come back here to test yourself.</p>
+      <button class="btn btn-action" onclick="setMode('study')" style="margin-top:16px;">Go Study →</button>
+    </div>
+    <div id="quizReady" style="display:none">
+      <p id="quizReadyText" style="margin-bottom:16px; color:#555;"></p>
+      <button class="btn btn-next" onclick="startQuiz()">Start Quiz →</button>
+    </div>
+  </div>
+
+  <div id="quizActive" style="display:none">
+    <div class="quiz-score-bar">
+      <div class="quiz-score-item"><div class="quiz-score-num" id="qCorrect">0</div><div class="quiz-score-label">Correct</div></div>
+      <div class="quiz-score-item"><div class="quiz-score-num" id="qWrong" style="color:#e67e22;">0</div><div class="quiz-score-label">Missed</div></div>
+      <div class="quiz-score-item"><div class="quiz-score-num" id="qRemain">0</div><div class="quiz-score-label">Left</div></div>
+    </div>
+    <div id="quizCard">
+      <div class="quiz-q" id="quizQ"></div>
+      <div id="quizMCWrap"></div>
+      <div id="quizRevealWrap" style="display:none; padding:0 4px;">
+        <input type="text" id="quizFillInput" class="quiz-fill-input"
+          placeholder="Type the Spanish answer…" autocomplete="off" autocorrect="off"
+          autocapitalize="off" spellcheck="false"
+          onkeydown="if(event.key==='Enter')submitFillAnswer()">
+        <div class="accent-keys">
+          <button class="accent-btn" type="button" onclick="insertAccent('á')">á</button>
+          <button class="accent-btn" type="button" onclick="insertAccent('é')">é</button>
+          <button class="accent-btn" type="button" onclick="insertAccent('í')">í</button>
+          <button class="accent-btn" type="button" onclick="insertAccent('ó')">ó</button>
+          <button class="accent-btn" type="button" onclick="insertAccent('ú')">ú</button>
+          <button class="accent-btn" type="button" onclick="insertAccent('ñ')">ñ</button>
+          <button class="accent-btn" type="button" onclick="insertAccent('ü')">ü</button>
+        </div>
+        <div style="text-align:center;">
+          <button class="btn btn-next" onclick="submitFillAnswer()">Submit →</button>
+        </div>
+      </div>
+      <div id="quizAnswerWrap" style="display:none; text-align:center;">
+        <div id="quizAnswerStatus"></div>
+        <div class="quiz-answer" id="quizAnswer"></div>
+        <div class="quiz-answer-translation" id="quizAnswerTranslation"></div>
+        <div class="quiz-answer-sub" id="quizAnswerSub"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-results" id="quizResults">
+    <h2>Quiz Complete!</h2>
+    <div class="quiz-pct" id="quizPct"></div>
+    <p id="quizResultMsg" style="color:#666; margin-bottom:24px;"></p>
+    <div style="display:flex;gap:12px;justify-content:center;">
+      <button class="btn btn-next" onclick="startQuiz()">Retry</button>
+      <button class="btn btn-muted" onclick="setMode('study')">Back to Study</button>
+    </div>
+  </div>
+</div>
+
+<!-- BROWSE MODE -->
+<div id="browseMode">
+  <div class="deck-bar" id="browseDeckBar" style="padding-left:0; margin-bottom:12px;">
+    <button class="deck-btn active" onclick="setDeck('all','browse')">All Cards</button>
+    <button class="deck-btn" onclick="setDeck('construction','browse')">🔧 Constructions</button>
+    <button class="deck-btn" onclick="setDeck('vocab','browse')">📚 Vocab Swaps</button>
+    <button class="deck-btn" onclick="setDeck('register','browse')">🎭 Register</button>
+    <button class="deck-btn" onclick="setDeck('grammar','browse')">⚠️ Grammar Traps</button>
+    <button class="deck-btn" onclick="setDeck('vocab-review','browse')">📖 Vocab Review</button>
+  </div>
+  <input class="browse-search" type="text" id="browseSearch" placeholder="Search cards..." oninput="renderBrowse()">
+  <div id="browseTable"></div>
+</div>
+
+<script>
+// =====================================================================
+// CARD DATA
+// =====================================================================
+const DECK_LABELS = {
+  construction:'🔧 Constructions', vocab:'📚 Vocab Swaps',
+  register:'🎭 Register', grammar:'⚠️ Grammar Traps', 'vocab-review':'📖 Vocab Review'
+};
+const DECK_TAG_CLASS = {
+  construction:'tag-construction', vocab:'tag-vocab',
+  register:'tag-register', grammar:'tag-grammar', 'vocab-review':'tag-vocab-review'
+};
+
+const ALL_CARDS = [
+// ---- CONSTRUCTIONS ----
+{deck:'construction',type:'flip',
+ front:'without delay',
+ back:'sin demora',
+ sub:'Also: sin dilación',
+ example:'"Es preciso adoptar medidas eficaces sin demora."'},
+{deck:'construction',type:'flip',
+ front:'has given rise to',
+ back:'ha dado lugar a',
+ sub:'dar lugar A — the "a" is part of the fixed expression',
+ example:'"La falta de inversión ha dado lugar a un grave deterioro."'},
+{deck:'construction',type:'flip',
+ front:'"It has been confirmed that…" (passive report)',
+ back:'Se ha confirmado que…',
+ sub:'The "se" creates the passive — it is never dropped',
+ example:'"Se ha confirmado que el proyecto se llevará a cabo."'},
+{deck:'construction',type:'flip',
+ front:'"will be carried out"',
+ back:'se llevará a cabo',
+ sub:'llevar A cabo — the "a" is required',
+ example:'"El proyecto se llevará a cabo el próximo año."'},
+{deck:'construction',type:'flip',
+ front:'"It should be noted that…"',
+ back:'Cabe señalar que…',
+ sub:'No preposition — never "cabe de señalar"',
+ example:'"Cabe señalar que las medidas han sido insuficientes."'},
+{deck:'construction',type:'flip',
+ front:'"calls into question" / "has called into question"',
+ back:'poner en entredicho / ha puesto en entredicho',
+ sub:'C1 formal · replaces "cuestionar" in academic writing',
+ example:'"Los expertos han puesto en entredicho la eficacia de las políticas."'},
+{deck:'construction',type:'flip',
+ front:'"makes clear" / "highlights"',
+ back:'pone de manifiesto',
+ sub:'C1 formal · common in academic and journalistic register',
+ example:'"El informe pone de manifiesto la gravedad del problema."'},
+{deck:'construction',type:'flip',
+ front:'"faces" / "tackles"',
+ back:'hace frente a',
+ sub:'hacer frente A — the "a" is required',
+ example:'"Es preciso hacer frente a los desafíos actuales."'},
+{deck:'construction',type:'flip',
+ front:'"with a view to" / "aiming at"',
+ back:'con miras a + inf',
+ sub:'Always followed by an infinitive',
+ example:'"Se adoptaron medidas con miras a mejorar la situación."'},
+{deck:'construction',type:'flip',
+ front:'"it is observed that" / "it can be seen that"',
+ back:'Se observa que…',
+ sub:'Formal written opener · common in academic reports',
+ example:'"Se observa que las políticas actuales no están funcionando."'},
+{deck:'construction',type:'flip',
+ front:'"it can be deduced from the above that…"',
+ back:'De lo anterior se desprende que…',
+ sub:'C1 academic — links back to previous point',
+ example:'"De lo anterior se desprende que es necesario actuar de inmediato."'},
+{deck:'construction',type:'flip',
+ front:'"entails" / "involves"',
+ back:'conlleva',
+ sub:'No direct common English equivalent',
+ example:'"Este enfoque conlleva riesgos que no deben subestimarse."'},
+{deck:'construction',type:'flip',
+ front:'"to the detriment of"',
+ back:'en detrimento de',
+ sub:'en detrimento de la calidad / de los más vulnerables',
+ example:'"Las medidas se tomaron en detrimento de la población más vulnerable."'},
+
+// ---- VOCAB SWAPS ----
+{deck:'vocab',type:'flip',
+ front:'"many people" (formal swap)',
+ back:'un amplio sector de la población',
+ sub:'Singular construction — takes "considera", not "consideran"',
+ example:'"Un amplio sector de la población desconoce el problema."'},
+{deck:'vocab',type:'flip',
+ front:'"things are going to get worse" (formal swap)',
+ back:'la situación se deteriorará',
+ sub:'Future tense, not "va a deteriorar"',
+ example:'"Se observa que la situación se deteriorará sin intervención."'},
+{deck:'vocab',type:'flip',
+ front:'"it\'s very serious" (formal swap)',
+ back:'reviste considerable gravedad',
+ sub:'The subject must be the thing that is serious',
+ example:'"La situación reviste considerable gravedad."'},
+{deck:'vocab',type:'flip',
+ front:'"nobody does anything" / "nothing has been done" (formal swap)',
+ back:'no se han adoptado medidas efectivas',
+ sub:'se-passive — no agent needed',
+ example:'"Pese a las advertencias, no se han adoptado medidas efectivas."'},
+{deck:'vocab',type:'flip',
+ front:'"we\'ve been dealing with this for years" (formal swap)',
+ back:'este problema persiste desde hace años',
+ sub:'Present tense — ongoing state',
+ example:'"Cabe señalar que este problema persiste desde hace años."'},
+{deck:'vocab',type:'flip',
+ front:'"it\'s necessary to + verb" (formal swap)',
+ back:'es preciso + inf  /  es necesario + inf',
+ sub:'No "que" before the infinitive in this construction',
+ example:'"Es preciso adoptar medidas eficaces sin demora."'},
+{deck:'vocab',type:'flip',
+ front:'"the policies" — which word? (not the police!)',
+ back:'las políticas',
+ sub:'las policías = police officers (false cognate — L29 error)',
+ example:'"Es preciso evaluar la eficacia de las políticas actuales."'},
+
+// ---- REGISTER (multiple choice) ----
+{deck:'register',type:'mc',
+ front:'"mejor dicho" — formal writing or spoken Spanish?',
+ options:['Spoken Spanish 🎤','Formal writing ✍️','Both 🔄'],
+ correct:0,
+ back:'Spoken Spanish 🎤',
+ translation:'that is to say / in other words',
+ sub:'In formal writing, use: es decir / esto es instead'},
+{deck:'register',type:'mc',
+ front:'"dicho esto" — formal writing or spoken Spanish?',
+ options:['Spoken Spanish 🎤','Formal writing ✍️','Both 🔄'],
+ correct:0,
+ back:'Spoken Spanish 🎤',
+ translation:'having said that',
+ sub:'In formal writing, use: sin embargo / no obstante instead'},
+{deck:'register',type:'mc',
+ front:'"eso sí" — formal writing or spoken Spanish?',
+ options:['Spoken Spanish 🎤','Formal writing ✍️','Both 🔄'],
+ correct:0,
+ back:'Spoken Spanish 🎤',
+ translation:'however / that said / mind you',
+ sub:'In formal writing, use: no obstante / ahora bien instead'},
+{deck:'register',type:'mc',
+ front:'"en cualquier caso" — formal writing or spoken Spanish?',
+ options:['Spoken Spanish 🎤','Formal writing ✍️','Both 🔄'],
+ correct:0,
+ back:'Spoken Spanish 🎤',
+ translation:'in any case',
+ sub:'Feels formal but is NOT written C1 — it appeared as an error in L28'},
+{deck:'register',type:'mc',
+ front:'"o sea" — formal writing or spoken Spanish?',
+ options:['Spoken Spanish 🎤','Formal writing ✍️','Both 🔄'],
+ correct:0,
+ back:'Spoken Spanish 🎤',
+ translation:'I mean / that is / basically',
+ sub:'Muletilla — never in formal writing'},
+{deck:'register',type:'mc',
+ front:'"sin embargo" — formal writing or spoken Spanish?',
+ options:['Spoken Spanish 🎤','Formal writing ✍️','Both 🔄'],
+ correct:1,
+ back:'Formal writing ✍️',
+ translation:'however / nevertheless',
+ sub:'Formal written connector — correct for academic and journalistic writing'},
+{deck:'register',type:'mc',
+ front:'"no obstante" — formal writing or spoken Spanish?',
+ options:['Spoken Spanish 🎤','Formal writing ✍️','Both 🔄'],
+ correct:1,
+ back:'Formal writing ✍️',
+ translation:'nevertheless / nonetheless',
+ sub:'Formal written connector — slightly more formal than sin embargo'},
+{deck:'register',type:'mc',
+ front:'"en consecuencia" — formal writing or spoken Spanish?',
+ options:['Spoken Spanish 🎤','Formal writing ✍️','Both 🔄'],
+ correct:1,
+ back:'Formal writing ✍️',
+ translation:'consequently / as a result',
+ sub:'Formal written connector — introduces a logical result'},
+{deck:'register',type:'mc',
+ front:'"en definitiva" — formal writing or spoken Spanish?',
+ options:['Spoken Spanish 🎤','Formal writing ✍️','Both 🔄'],
+ correct:2,
+ back:'Both 🔄',
+ translation:'ultimately / in short / all in all',
+ sub:'More formal than "o sea" — acceptable in both C1 writing and speech'},
+{deck:'register',type:'flip',
+ front:'"pues" / "bueno" / "este…" — what are these called in Spanish linguistics?',
+ back:'Muletillas',
+ sub:'Verbal fillers — never in formal writing, avoid in C1 spoken Spanish',
+ example:'Replace with silence, or a spoken C1 repair: "lo que quiero decir es que…"'},
+
+// ---- GRAMMAR TRAPS ----
+{deck:'grammar',type:'mc',
+ front:'"Confirmó que las medidas se _____."',
+ options:['implementaran (imperfect subj.)','implementaría (conditional)','implementaron (preterite)'],
+ correct:1,
+ back:'implementaría',
+ sub:'confirmó/afirmó/declaró + que → INDICATIVE in subordinate clause',
+ example:'"Confirmó que las medidas se implementarían a partir del mes siguiente."'},
+{deck:'grammar',type:'flip',
+ front:'"cabe señalar" — is there a preposition before señalar?',
+ back:'No. Cabe señalar (no preposition)',
+ sub:'It is never "cabe de señalar" — this has appeared as an error 3+ times',
+ example:'"Cabe señalar que el problema persiste desde hace años."'},
+{deck:'grammar',type:'flip',
+ front:'"es necesario" — which is correct?\n(a) es necesario evaluar los datos\n(b) es necesario que evalúen los datos\n(c) both are correct',
+ back:'(c) Both are correct',
+ sub:'es necesario + INF (no que) · OR · es necesario QUE + subjunctive\nNever: "es necesario que evaluar" (mixing the two)',
+ example:'"Es necesario evaluar los datos." / "Es necesario que se evalúen los datos."'},
+{deck:'grammar',type:'mc',
+ front:'"Las conclusiones fueron _____ por el comité."',
+ options:['presentado','presentadas','presentados'],
+ correct:1,
+ back:'presentaDAS',
+ sub:'Feminine plural subject (las conclusiones) → participio must be -adas',
+ example:'"Las leyes fueron aprobadas / Los acuerdos fueron firmados."'},
+{deck:'grammar',type:'mc',
+ front:'"La decisión fue _____ por la junta."',
+ options:['tomado','tomada','tomados'],
+ correct:1,
+ back:'tomADA',
+ sub:'Feminine singular subject (la decisión) → participio must be -ada',
+ example:'"La propuesta fue rechazada por el comité."'},
+{deck:'grammar',type:'flip',
+ front:'"Si hubiéramos actuado antes, _____ evitado la crisis."',
+ back:'habríamos evitado',
+ sub:'Person must match in both clauses: si hubiéramos (nosotros) → habríamos (nosotros)',
+ example:'"Si hubiéramos actuado antes, habríamos evitado la crisis."'},
+{deck:'grammar',type:'flip',
+ front:'"ir a + inf" in reported speech (past) → what changes?',
+ back:'ir a + inf → iba a + inf',
+ sub:'Direct: "Voy a presentar los datos" → Reported: "dijo que iba a presentar los datos"',
+ example:'"Afirmó que iba a implementar las medidas el mes siguiente."'},
+{deck:'grammar',type:'mc',
+ front:'Which word means "policies" (not police officers)?',
+ options:['las policías','las políticas','los políticos'],
+ correct:1,
+ back:'las políticas = policies',
+ sub:'las policías = police officers · los políticos = politicians (all false cognates)',
+ example:'"Es preciso evaluar la eficacia de las políticas actuales."'},
+
+// ---- VOCAB REVIEW (from dashboard) ----
+{deck:'vocab-review',type:'flip',front:'to suggest',back:'sugerir',sub:'Stem-change e→ie · triggers subjunctive'},
+{deck:'vocab-review',type:'flip',front:'to recommend',back:'recomendar',sub:'Stem-change e→ie · recomiendo'},
+{deck:'vocab-review',type:'flip',front:'to protect',back:'proteger',sub:'Irregular yo: protejo → subjunctive: proteja'},
+{deck:'vocab-review',type:'flip',front:'to manage to / achieve',back:'lograr',sub:'logramos terminar = we managed to finish'},
+{deck:'vocab-review',type:'flip',front:'to respond / reply',back:'responder',sub:'Participle: respondido (not "respuesta" which is a noun)'},
+{deck:'vocab-review',type:'flip',front:'to lose',back:'perder',sub:'Stem-change e→ie · perdido'},
+{deck:'vocab-review',type:'flip',front:'to pay',back:'pagar',sub:'Indirect object: pagar a alguien → les pagó'},
+{deck:'vocab-review',type:'flip',front:'setback / obstacle',back:'el contratiempo',sub:'From diagnostic reading passage'},
+{deck:'vocab-review',type:'flip',front:'environment / atmosphere',back:'el ambiente',sub:'Can mean physical surroundings or social vibe'},
+{deck:'vocab-review',type:'flip',front:'bag / stock market',back:'la bolsa',sub:'Context-dependent meaning — bolsa de trabajo = job market'},
+{deck:'vocab-review',type:'flip',front:'despite / in spite of',back:'a pesar de (que)',sub:'a pesar de + noun · a pesar de que + subjunctive'},
+{deck:'vocab-review',type:'flip',front:'unless',back:'a menos que',sub:'Always triggers subjunctive'},
+{deck:'vocab-review',type:'flip',front:'so that / in order that',back:'para que',sub:'Always triggers subjunctive'},
+{deck:'vocab-review',type:'flip',front:'however / nevertheless',back:'sin embargo',sub:'Formal written connector — written C1'},
+{deck:'vocab-review',type:'flip',front:'I hope that / if only',back:'ojalá (que)',sub:'Always triggers subjunctive · ojalá llueva mañana'},
+{deck:'vocab-review',type:'flip',front:'we\'ll take care of it',back:'nos encargaremos',sub:'Future of encargarse de · yo me encargo = I\'ll handle it (present)'},
+{deck:'vocab-review',type:'flip',front:'despite everything',back:'a pesar de todo',sub:'Works in formal and conversational register'},
+{deck:'vocab-review',type:'flip',front:'it\'s a deal!',back:'¡trato hecho!',sub:'Colloquial Spain · sealing an agreement in conversation'},
+{deck:'vocab-review',type:'flip',front:'point it out to me',back:'señálamelo',sub:'Imperative of señalar + double pronoun'},
+{deck:'vocab-review',type:'flip',front:'to give rise to / lead to',back:'dar lugar a',sub:'C1 formal · replaces "causar" in academic writing'},
+{deck:'vocab-review',type:'flip',front:'to make clear / highlight',back:'poner de manifiesto',sub:'C1 formal · common in academic and journalistic register'},
+{deck:'vocab-review',type:'flip',front:'to carry out / implement',back:'llevar a cabo',sub:'C1 formal · llevar a cabo un proyecto'},
+{deck:'vocab-review',type:'flip',front:'to face / tackle',back:'hacer frente a',sub:'hacer frente a los desafíos · C1'},
+{deck:'vocab-review',type:'flip',front:'to entail / involve',back:'conllevar',sub:'conlleva riesgos · no direct common English equivalent'},
+{deck:'vocab-review',type:'flip',front:'to the detriment of',back:'en detrimento de',sub:'en detrimento de la calidad'},
+{deck:'vocab-review',type:'flip',front:'with a view to / aiming at',back:'con miras a',sub:'Always followed by infinitive: con miras a mejorar'},
+{deck:'vocab-review',type:'flip',front:'to call into question',back:'poner en entredicho',sub:'C1 · formal · replaces "cuestionar" in academic contexts'},
+{deck:'vocab-review',type:'flip',front:'without delay',back:'sin demora',sub:'Also: sin dilación · appeared as error L29'},
+{deck:'vocab-review',type:'flip',front:'the policies (not the police!)',back:'las políticas',sub:'las policías = police officers (false cognate — L29 error)'},
+];
+
+// =====================================================================
+// STATE
+// =====================================================================
+let currentMode = 'study';
+let studyDeck = 'all';
+let quizDeck = 'all';
+let browseDeck = 'all';
+
+let studyCards = [];
+let studyCurrent = 0;
+let isFlipped = false;
+let mcAnswered = false;
+let mcCorrect = false;
+
+// localStorage persistence
+const LS_KEY = 'spanishFlash_known_v2';
+let knownSet = new Set();
+function loadKnown() {
+  try { const d = localStorage.getItem(LS_KEY); if(d) knownSet = new Set(JSON.parse(d)); } catch(e){}
+}
+function saveKnown() {
+  try { localStorage.setItem(LS_KEY, JSON.stringify([...knownSet])); } catch(e){}
+}
+loadKnown();
+
+// Quiz state
+let quizCards = [];
+let quizCurrent = 0;
+let quizScore = {correct:0, wrong:0};
+let quizMCAnswered = false;
+
+// =====================================================================
+// MODE SWITCHING
+// =====================================================================
+function setMode(mode) {
+  currentMode = mode;
+  document.querySelectorAll('.mode-btn').forEach((b,i) => {
+    b.classList.toggle('active', ['study','quiz','browse'][i] === mode);
+  });
+  document.getElementById('studyMode').style.display = mode==='study' ? '' : 'none';
+  document.getElementById('quizMode').style.display = mode==='quiz' ? 'block' : 'none';
+  document.getElementById('browseMode').style.display = mode==='browse' ? 'block' : 'none';
+  if(mode==='quiz') initQuizMode();
+  if(mode==='browse') renderBrowse();
+}
+
+// =====================================================================
+// DECK SELECTION
+// =====================================================================
+function setDeck(deck, mode) {
+  const barId = mode==='study' ? 'studyDeckBar' : mode==='quiz' ? '#quizMode .deck-bar' : 'browseDeckBar';
+  const bar = mode==='study' ? document.getElementById('studyDeckBar') :
+              mode==='quiz' ? document.querySelector('#quizMode .deck-bar') :
+              document.getElementById('browseDeckBar');
+  if(bar) bar.querySelectorAll('.deck-btn').forEach((b,i)=>{
+    const decks = ['all','construction','vocab','register','grammar','vocab-review'];
+    b.classList.toggle('active', decks[i]===deck);
+  });
+  if(mode==='study') { studyDeck=deck; initStudy(); }
+  if(mode==='quiz')  { quizDeck=deck; initQuizMode(); }
+  if(mode==='browse') { browseDeck=deck; renderBrowse(); }
+}
+
+function getFilteredCards(deck) {
+  return deck==='all' ? [...ALL_CARDS] : ALL_CARDS.filter(c=>c.deck===deck);
+}
+
+// =====================================================================
+// STUDY MODE
+// =====================================================================
+function initStudy() {
+  studyCards = getFilteredCards(studyDeck);
+  studyCurrent = 0;
+  isFlipped = false;
+  mcAnswered = false;
+  showStudyCard();
+  updateStudyProgress();
+}
+
+function getStudyCardIndex() {
+  // Index into ALL_CARDS for the current studyCard
+  return ALL_CARDS.indexOf(studyCards[studyCurrent]);
+}
+
+function showStudyCard() {
+  const remaining = studyCards.filter((_,i)=>!knownSet.has(ALL_CARDS.indexOf(studyCards[i])));
+  const scene = document.getElementById('cardScene');
+  const mcCard = document.getElementById('mcCard');
+  const flipBtns = document.getElementById('flipBtns');
+  const mcNextBtn = document.getElementById('mcNextBtn');
+  const allDone = document.getElementById('allDone');
+
+  if(remaining.length===0){
+    allDone.style.display='block'; scene.style.display='none'; mcCard.style.display='none';
+    flipBtns.style.display='none'; mcNextBtn.style.display='none';
+    document.getElementById('studyCounter').textContent='';
+    return;
+  }
+  allDone.style.display='none';
+
+  // Skip known cards
+  while(knownSet.has(ALL_CARDS.indexOf(studyCards[studyCurrent])) && remaining.length>0){
+    studyCurrent=(studyCurrent+1)%studyCards.length;
+  }
+
+  const card = studyCards[studyCurrent];
+  document.getElementById('studyCounter').textContent=`Card ${studyCurrent+1} of ${studyCards.length}`;
+
+  // Reset flip
+  scene.classList.remove('flipped');
+  isFlipped=false;
+
+  if(card.type==='mc'){
+    scene.style.display='none'; mcCard.style.display=''; flipBtns.style.display='none'; mcNextBtn.style.display='none';
+    renderMCCard(card);
+  } else {
+    scene.style.display=''; mcCard.style.display='none'; flipBtns.style.display=''; mcNextBtn.style.display='none';
+    renderFlipCard(card);
+  }
+  updateStudyProgress();
+}
+
+function renderFlipCard(card){
+  document.getElementById('frontLabel').textContent = DECK_LABELS[card.deck] || '';
+  document.getElementById('frontMain').textContent = card.front;
+  document.getElementById('frontSub').textContent = '';
+  document.getElementById('backLabel').textContent = 'Spanish';
+  document.getElementById('backMain').textContent = card.back;
+  document.getElementById('backSub').textContent = card.sub || '';
+  document.getElementById('backTranslation').textContent = card.translation ? '→ '+card.translation : '';
+  document.getElementById('backExample').textContent = card.example || '';
+  const tagEl = document.getElementById('backTag');
+  tagEl.innerHTML = `<span class="tag ${DECK_TAG_CLASS[card.deck]||''}">${DECK_LABELS[card.deck]||''}</span>`;
+}
+
+function renderMCCard(card){
+  document.getElementById('mcLabel').textContent = DECK_LABELS[card.deck]||'';
+  document.getElementById('mcQuestion').textContent = card.front;
+  mcAnswered=false; mcCorrect=false;
+
+  const opts = document.getElementById('mcOptions');
+  opts.innerHTML='';
+  card.options.forEach((opt,i)=>{
+    const btn=document.createElement('button');
+    btn.className='mc-opt'; btn.textContent=opt;
+    btn.onclick=()=>selectMCOption(card,i);
+    opts.appendChild(btn);
+  });
+
+  const fb=document.getElementById('mcFeedback');
+  fb.className='mc-feedback'; fb.textContent='';
+  document.getElementById('mcNextBtn').style.display='none';
+}
+
+function selectMCOption(card,chosen){
+  if(mcAnswered) return;
+  mcAnswered=true;
+  mcCorrect=(chosen===card.correct);
+  const opts=document.getElementById('mcOptions').querySelectorAll('.mc-opt');
+  opts.forEach((btn,i)=>{
+    btn.disabled=true;
+    if(i===card.correct) btn.classList.add('correct');
+    else if(i===chosen && !mcCorrect) btn.classList.add('wrong');
+  });
+  const fb=document.getElementById('mcFeedback');
+  if(mcCorrect){
+    fb.className='mc-feedback ok show';
+    fb.innerHTML=`<strong>✓ Correct!</strong><br>${card.back}${card.translation?' · <em>'+card.translation+'</em>':''}<br><span style="color:#555;font-size:0.78rem;">${card.sub||''}</span>${card.example?'<br><em style="font-size:0.76rem;color:#777;">'+card.example+'</em>':''}`;
+  } else {
+    fb.className='mc-feedback bad show';
+    fb.innerHTML=`<strong>✗</strong> The correct answer is: <strong>${card.options[card.correct]}</strong><br>${card.back}${card.translation?' · <em>'+card.translation+'</em>':''}<br><span style="color:#777;font-size:0.78rem;">${card.sub||''}</span>${card.example?'<br><em style="font-size:0.76rem;color:#777;">'+card.example+'</em>':''}`;
+  }
+  document.getElementById('mcNextBtn').style.display='';
+}
+
+function flipCard(){
+  const scene=document.getElementById('cardScene');
+  scene.classList.toggle('flipped');
+  isFlipped=!isFlipped;
+}
+
+function markKnow(){
+  knownSet.add(getStudyCardIndex()); saveKnown();
+  studyCurrent=(studyCurrent+1)%studyCards.length;
+  isFlipped=false; showStudyCard();
+}
+function markLearn(){
+  knownSet.delete(getStudyCardIndex()); saveKnown();
+  studyCurrent=(studyCurrent+1)%studyCards.length;
+  isFlipped=false; showStudyCard();
+}
+function markKnowMC(){
+  if(mcAnswered){ knownSet.add(ALL_CARDS.indexOf(studyCards[studyCurrent])); saveKnown(); }
+  studyCurrent=(studyCurrent+1)%studyCards.length;
+  mcAnswered=false; showStudyCard();
+}
+function markLearnMC(){
+  knownSet.delete(ALL_CARDS.indexOf(studyCards[studyCurrent])); saveKnown();
+  studyCurrent=(studyCurrent+1)%studyCards.length;
+  mcAnswered=false; showStudyCard();
+}
+
+function nextCard(){
+  studyCurrent=(studyCurrent+1)%studyCards.length;
+  while(knownSet.has(ALL_CARDS.indexOf(studyCards[studyCurrent]))){
+    studyCurrent=(studyCurrent+1)%studyCards.length;
+    if(studyCurrent===0) break;
+  }
+  isFlipped=false; mcAnswered=false; showStudyCard();
+}
+function prevCard(){
+  studyCurrent=(studyCurrent-1+studyCards.length)%studyCards.length;
+  isFlipped=false; mcAnswered=false; showStudyCard();
+}
+function shuffleDeck(){
+  for(let i=studyCards.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[studyCards[i],studyCards[j]]=[studyCards[j],studyCards[i]];}
+  studyCurrent=0; isFlipped=false; mcAnswered=false; showStudyCard();
+}
+function resetKnown(){
+  // Reset only current deck
+  studyCards.forEach(c=>knownSet.delete(ALL_CARDS.indexOf(c)));
+  saveKnown(); studyCurrent=0; isFlipped=false; mcAnswered=false; showStudyCard();
+}
+
+function updateStudyProgress(){
+  const total=studyCards.length;
+  const k=studyCards.filter((_,i)=>knownSet.has(ALL_CARDS.indexOf(studyCards[i]))).length;
+  document.getElementById('studyFill').style.width=(total?k/total*100:0)+'%';
+  document.getElementById('studyKnown').textContent=k+' known';
+  document.getElementById('studyTotal').textContent='of '+total;
+}
+
+// =====================================================================
+// QUIZ MODE
+// =====================================================================
+function initQuizMode(){
+  const filtered = getFilteredCards(quizDeck);
+  const kCards = filtered.filter(c=>knownSet.has(ALL_CARDS.indexOf(c)));
+
+  document.getElementById('quizIntro').style.display='block';
+  document.getElementById('quizActive').style.display='none';
+  document.getElementById('quizResults').style.display='none';
+
+  // Stats
+  const statsEl=document.getElementById('quizStats');
+  statsEl.innerHTML=`
+    <div class="quiz-score-item"><div class="quiz-score-num">${kCards.length}</div><div class="quiz-score-label">Ready to quiz</div></div>
+    <div class="quiz-score-item"><div class="quiz-score-num">${filtered.length-kCards.length}</div><div class="quiz-score-label">Still studying</div></div>
+    <div class="quiz-score-item"><div class="quiz-score-num">${filtered.length}</div><div class="quiz-score-label">Total cards</div></div>
+  `;
+
+  if(kCards.length===0){
+    document.getElementById('quizEmpty').style.display='block';
+    document.getElementById('quizReady').style.display='none';
+  } else {
+    document.getElementById('quizEmpty').style.display='none';
+    document.getElementById('quizReady').style.display='block';
+    document.getElementById('quizReadyText').textContent=
+      `${kCards.length} card${kCards.length>1?'s':''} ready to test.`;
+  }
+}
+
+function startQuiz(){
+  const filtered=getFilteredCards(quizDeck);
+  quizCards=filtered.filter(c=>knownSet.has(ALL_CARDS.indexOf(c)));
+  if(quizCards.length===0){initQuizMode();return;}
+  // Shuffle
+  for(let i=quizCards.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[quizCards[i],quizCards[j]]=[quizCards[j],quizCards[i]];}
+  quizCurrent=0; quizScore={correct:0,wrong:0}; quizMCAnswered=false;
+
+  document.getElementById('quizIntro').style.display='none';
+  document.getElementById('quizActive').style.display='block';
+  document.getElementById('quizResults').style.display='none';
+  showQuizCard();
+}
+
+function showQuizCard(){
+  if(quizCurrent>=quizCards.length){endQuiz();return;}
+  updateQuizScoreBar();
+  const card=quizCards[quizCurrent];
+  quizMCAnswered=false;
+
+  document.getElementById('quizQ').textContent=card.front;
+  const mcWrap=document.getElementById('quizMCWrap');
+  const revealWrap=document.getElementById('quizRevealWrap');
+  const answerWrap=document.getElementById('quizAnswerWrap');
+  mcWrap.innerHTML=''; revealWrap.style.display='none'; answerWrap.style.display='none';
+
+  if(card.type==='mc'){
+    // Show shuffled options
+    const opts=[...card.options.map((o,i)=>({text:o,idx:i}))];
+    for(let i=opts.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[opts[i],opts[j]]=[opts[j],opts[i]];}
+    const wrap=document.createElement('div');
+    wrap.className='mc-options';
+    opts.forEach(o=>{
+      const btn=document.createElement('button');
+      btn.className='mc-opt'; btn.textContent=o.text;
+      btn.onclick=()=>quizSelectMC(card,o.idx,btn,wrap);
+      wrap.appendChild(btn);
+    });
+    mcWrap.appendChild(wrap);
+  } else {
+    revealWrap.style.display='block';
+    // Reset input and focus
+    const inp=document.getElementById('quizFillInput');
+    if(inp){ inp.value=''; inp.disabled=false; inp.className='quiz-fill-input'; }
+    setTimeout(()=>{ if(inp) inp.focus(); },80);
+  }
+}
+
+function quizSelectMC(card,chosen,clickedBtn,wrap){
+  if(quizMCAnswered) return;
+  quizMCAnswered=true;
+  const isCorrect=(chosen===card.correct);
+  wrap.querySelectorAll('.mc-opt').forEach((b,i)=>{
+    b.disabled=true;
+    // find which option index this button corresponds to — use text match
+    const optIdx=card.options.indexOf(b.textContent);
+    if(optIdx===card.correct) b.classList.add('correct');
+    else if(b===clickedBtn && !isCorrect) b.classList.add('wrong');
+  });
+
+  if(isCorrect) quizScore.correct++; else quizScore.wrong++;
+  updateQuizScoreBar();
+
+  // Show sub info
+  const answerWrap=document.getElementById('quizAnswerWrap');
+  document.getElementById('quizAnswer').style.display='block';
+  document.getElementById('quizAnswer').textContent=card.back;
+  const tEl=document.getElementById('quizAnswerTranslation');
+  tEl.style.display=card.translation?'block':'none';
+  tEl.textContent=card.translation?'→ '+card.translation:'';
+  const sEl=document.getElementById('quizAnswerSub');
+  sEl.style.display=card.sub?'block':'none';
+  sEl.textContent=card.sub||'';
+  document.getElementById('quizSelfRate').style.display='none';
+  answerWrap.style.display='block';
+
+  // Auto-advance after a beat
+  setTimeout(()=>{quizCurrent++; showQuizCard();},1600);
+}
+
+// ---- FILL-IN-BLANK ----
+function normalizeAns(s){
+  return (s||'').trim().toLowerCase()
+    .normalize('NFD').replace(/[̀-ͯ]/g,'')
+    .replace(/[…\.\(\)¡!¿?]+/g,'').replace(/\s+/g,' ').trim();
+}
+function getAcceptable(back){
+  // Take the part before any note marker (·  — !)
+  const main=(back||'').split(/\s+[·—]\s+/)[0].trim().replace(/[…\.]+$/,'');
+  return main.split(/\s*\/\s*|\n/)
+    .map(a=>normalizeAns(a)).filter(a=>a.length>1);
+}
+function insertAccent(ch){
+  const inp=document.getElementById('quizFillInput');
+  if(!inp) return;
+  const s=inp.selectionStart,e=inp.selectionEnd;
+  inp.value=inp.value.slice(0,s)+ch+inp.value.slice(e);
+  inp.setSelectionRange(s+1,s+1); inp.focus();
+}
+function submitFillAnswer(){
+  const inp=document.getElementById('quizFillInput');
+  if(!inp||inp.disabled) return;
+  const typed=normalizeAns(inp.value);
+  if(!typed){ inp.focus(); return; }
+  const card=quizCards[quizCurrent];
+  const acceptable=getAcceptable(card.back);
+  const isCorrect=acceptable.length>0 && acceptable.some(a=>typed===a);
+  inp.disabled=true;
+  inp.classList.add(isCorrect?'correct-input':'wrong-input');
+  if(isCorrect) quizScore.correct++; else quizScore.wrong++;
+  updateQuizScoreBar();
+  document.getElementById('quizRevealWrap').style.display='none';
+  const statusEl=document.getElementById('quizAnswerStatus');
+  statusEl.innerHTML=isCorrect
+    ?'<div class="quiz-status-ok">✓ Correct!</div>'
+    :'<div class="quiz-status-bad">✗ The answer is:</div>';
+  document.getElementById('quizAnswer').style.display='block';
+  document.getElementById('quizAnswer').textContent=card.back;
+  const tEl=document.getElementById('quizAnswerTranslation');
+  tEl.style.display=card.translation?'block':'none';
+  tEl.textContent=card.translation?'→ '+card.translation:'';
+  const sEl=document.getElementById('quizAnswerSub');
+  sEl.style.display=card.sub?'block':'none';
+  sEl.textContent=card.sub||'';
+  document.getElementById('quizAnswerWrap').style.display='block';
+  setTimeout(()=>{quizCurrent++;showQuizCard();},isCorrect?1500:2600);
+}
+
+function updateQuizScoreBar(){
+  document.getElementById('qCorrect').textContent=quizScore.correct;
+  document.getElementById('qWrong').textContent=quizScore.wrong;
+  document.getElementById('qRemain').textContent=Math.max(0,quizCards.length-quizCurrent);
+}
+
+function endQuiz(){
+  document.getElementById('quizActive').style.display='none';
+  document.getElementById('quizResults').style.display='block';
+  const total=quizScore.correct+quizScore.wrong;
+  const pct=total?Math.round(quizScore.correct/total*100):0;
+  document.getElementById('quizPct').textContent=`${quizScore.correct}/${total} — ${pct}%`;
+  const msgs=['Keep drilling — you\'ve got this!','Getting there — keep at it!','Solid — almost locked in!','Very good — keep them sharp!','Perfect! These are locked in!'];
+  document.getElementById('quizResultMsg').textContent=msgs[Math.min(4,Math.floor(pct/20))];
+  // Save to history
+  if(total>0){
+    const now=new Date();
+    const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    const item={date:now.toISOString().split('T')[0],day:days[now.getDay()],deck:quizDeck,correct:quizScore.correct,total,pct};
+    try{
+      const h=JSON.parse(localStorage.getItem('spanishFlash_quizHistory')||'[]');
+      h.unshift(item); if(h.length>60) h.length=60;
+      localStorage.setItem('spanishFlash_quizHistory',JSON.stringify(h));
+    }catch(e){}
+  }
+}
+
+// =====================================================================
+// BROWSE MODE
+// =====================================================================
+function renderBrowse(){
+  const q=(document.getElementById('browseSearch').value||'').toLowerCase();
+  const cards=getFilteredCards(browseDeck).filter(c=>{
+    if(!q) return true;
+    return (c.front+c.back+(c.sub||'')+(c.translation||'')).toLowerCase().includes(q);
+  });
+
+  const sections={};
+  cards.forEach(c=>{if(!sections[c.deck]) sections[c.deck]=[];sections[c.deck].push(c);});
+
+  let html='<table class="browse-table"><thead><tr><th>Question / Front</th><th>Answer</th><th>Notes</th><th>Deck</th></tr></thead><tbody>';
+  const deckOrder=['construction','vocab','register','grammar','vocab-review'];
+  deckOrder.forEach(d=>{
+    if(!sections[d]||!sections[d].length) return;
+    html+=`<tr><td colspan="4" class="section-heading">${DECK_LABELS[d]}</td></tr>`;
+    sections[d].forEach(c=>{
+      const tagCls=DECK_TAG_CLASS[d]||'';
+      html+=`<tr>
+        <td class="browse-front">${esc(c.front)}</td>
+        <td class="browse-back">${esc(c.back)}</td>
+        <td class="browse-sub">${esc(c.sub||'')}${c.translation?' <em>· '+esc(c.translation)+'</em>':''}</td>
+        <td><span class="tag ${tagCls}">${d}</span></td>
+      </tr>`;
+    });
+  });
+  html+='</tbody></table>';
+  if(!cards.length) html='<p style="color:#aaa;padding:20px;">No cards match your search.</p>';
+  document.getElementById('browseTable').innerHTML=html;
+}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/\n/g,' ');}
+
+// =====================================================================
+// KEYBOARD SHORTCUTS
+// =====================================================================
+document.addEventListener('keydown',e=>{
+  if(currentMode!=='study') return;
+  const card=studyCards[studyCurrent];
+  if(!card||card.type==='mc') return;
+  if(e.code==='Space'){e.preventDefault();flipCard();}
+  if(e.code==='ArrowRight') nextCard();
+  if(e.code==='ArrowLeft') prevCard();
+  if(e.code==='KeyK') markKnow();
+  if(e.code==='KeyL') markLearn();
+});
+
+// =====================================================================
+// INIT
+// =====================================================================
+initStudy();
+setMode('study');
+</script>
+</body>
+</html>
