@@ -1,7 +1,8 @@
 # 📊 Student Progress — Andrew
 
 **Level at start:** B1 / B1+ (assessed 2026-04-16)
-**Target level:** B2
+**Level now:** B2+ (assessed Aug 2026) — approaching C1
+**Target level:** C1
 **Session limit:** 3 exercises per day (unless Andrew requests more). No more than 10 questions per exercise — I determine the count and vary it. Andrew decides how many exercises per session.
 
 ---
@@ -1920,3 +1921,348 @@ Next session queue:
 1. Warm-up: gauntlet + passive agreement + register swap (card open)
 2. L28 — Register drills Step 3-4: mixed (some swaps marked, some unmarked)
 3. Dashboard update (weekly Friday update)
+
+---
+
+**LESSON 28: Register Step 3 + Persistent Gaps (Nov 13, 2026)**
+
+Warm-up:
+
+Part 1 — Reported speech indicative (2/3):
+- #1 ❌ "iban tenidas" → should be tendrían/tenían (affirmó que + indicative — wrong construction)
+- #2 ✅ eran (indicative)
+- #3 ✅ implementaría (confirmó que + conditional; 3rd persistent gap now resolving)
+
+Part 2 — Passive participio agreement (2/3):
+- #1 ✅ fueron aprobadas (corrected correctly)
+- #2 ✅ firmados (correctly identified as correct)
+- #3 ❌ wrote "correct" for "fue tomado" — LA decisión = feminine → fue tomADA (recurring miss)
+
+Part 3 — Register (3/3 ✅)
+
+**Exercise 1 — Step 3: Spot the informals, no markers (4/8):**
+- S1 ✅✅ spotted mucha gente + las cosas van a ir peor; rewrite clean
+- S2 ❌ missed "Es que" opener; kept it in rewrite; swapped other two items correctly (0.5/2)
+- S3 ✅❌ spotted dicho esto + es muy grave; kept "va a mejorar" (ir a + inf = informal); missing "que" after se observa (1/2)
+- S4 ✅❌ spotted o sea + hay que; used "en cualquier caso" (SPOKEN marker — cannot appear in formal writing); preocupada→preocupado agreement (0.5/2)
+
+**Exercise 2 — Full production, card open (1.5/3):**
+- #1 ❌ structurally broken — tried to combine "causa" + "reviste" simultaneously; "dar lugar a" was the correct construction
+- #2 ✅ confirmó que implementaría ✅ (indicative correct — BREAKTHROUGH confirmed); minor se-passive fix needed
+- #3 partial — "un amplio sector" ✅; "no sabían"→"no sabía" (agreement); "la problema"→"del problema" (masculine); verb choice: desconoce > no saber
+
+**Exercise 3 — Card closed (1.5/2):**
+- #1 partial — "no se han adoptado medidas efectivas" ✅; "No obstante los efuerzaron" broken (efuerzaron not a word; use: a pesar de los esfuerzos realizados)
+- #2 ✅ PERFECT: "Cabe señalar que este problema persiste desde hace años sin solución." Clean C1.
+
+**LESSON 28 STATUS: COMPLETE ✅**
+
+Scores: Warm-up 7/9 | Ex1 4/8 | Ex2 1.5/3 | Ex3 1.5/2
+
+Persistent flags:
+- En cualquier caso = SPOKEN ONLY (written: sin embargo / no obstante / en consecuencia) — added to card
+- Passive participio agreement: check subject's gender+number every time
+- confirmó + indicative: BREAKTHROUGH confirmed in Ex2 #2
+
+Week of Nov 9–13: 5/5 🏆 Perfect week (L24, L25, L26, L27, L28)
+
+---
+
+## Lesson 29 — Participio Agreement + Step 4 Production
+**Date:** Nov 16, 2026
+
+### Warm-up Results
+- Part 1 (conditional/passive): firmaría ✓ | fueron ✓ | "fueron tenidas" ❌ (recurring: tener doesn't form ser+passive)
+- Part 2 (participio agreement): correct ✓ | "han sidos" ❌ (agreement on auxiliary) | fue rechazada ✓ | fueron firmados ✓
+- Part 3 (register): written ✓
+
+**Warm-up: ~4/8**
+
+### Exercise 1 — Sentence Rewriting (card-closed)
+1. "da lugar deterioro" ❌ — missing required "a" in dar lugar A
+2. "Reviste considerable gravedad la situación no va a mejorar" — structure error (two clauses not joined)
+3. "Es preciso necessario tomar medidas urgentes" ✅ with note (es preciso OR es necesario, not both)
+4. "un amplio sector de los expertos tienen preguntas del efecaz policias ahora" ❌ — policías ≠ políticas (false cognate)
+
+**Ex1: ~2/4**
+
+### Exercise 2 — Free Production (card used — admitted)
+1. "La falta de inversión ha dado lugar a un grave deterioro de la situación" ✅ PERFECT — dar lugar A transferred correctly
+2. "Es necessario que adapte medidas eficacia sin detenido" ❌ — "sin detenido" not valid; correct = sin demora
+3. "Ha confirmado que el proyecto se llevó cabo la proxima año" ❌ — missing "a" in se llevó A cabo; próximo año (agreement)
+4. (card-assisted) Attempted; near-correct with card
+
+**Ex2: ~1.5/4** (card used — retrieval gap noted)
+
+### Key Errors — L29
+- **dar lugar A** (the A is part of the fixed expression) — transferred correctly in Ex2 #1 after drilling in Ex1
+- **sin demora** = "without delay" → NOT "sin detenido" (added to vocab)
+- **policías ≠ políticas** — false cognate; policías = police officers, políticas = policies
+- **se llevará A cabo / se llevó A cabo** — the "a" is required; recurring miss
+- **Card dependency confirmed** — admitted using card for Ex2; scores taken with that caveat
+
+### Session Diagnosis
+Retrieval gap identified: Andrew can produce correct Spanish WITH the card but cannot retrieve expressions FROM MEMORY. Sessions alone won't fix this. Prescribed: 5 min/day active recall outside sessions.
+
+---
+
+## Lesson 30 — Construction Drilling (Retrieval Focus)
+**Date:** Nov 17, 2026
+
+### Warm-up Results (card-closed)
+Full 6-expression recall attempt WITHOUT card:
+1. ❌ (blank / wrong)
+2. ❌
+3. ❌
+4. ❌
+5. ❌
+6. ❌
+
+**Warm-up: 0/6 card-closed**
+
+### Exercise 1 — Card-Open Production
+Allowed card for all 6 items. Results: approximately 4.5/6 correct with card.
+
+**Ex1: 4.5/6 card-open**
+
+### Exercise 2 — Attempted cold
+Andrew attempted several constructions without card; described as "broken sentences" and "can't do without the card."
+
+**Ex2: ~1/4** (retrieval gap)
+
+### Session Diagnosis — Confirmed
+- 0/6 card-closed → 4.5/6 card-open = pattern recognition is there, retrieval is not
+- Root cause: has been using card as a crutch; patterns stored as recognition (passive) not recall (active)
+- Fix prescribed: 5 min/day active recall = write each expression from scratch without looking
+- Flashcard app created to support daily active recall practice
+
+### Flashcard App
+Created: `flashcards.html` in Spanish Language Tutor folder
+- 38 cards across 4 decks: Constructions, Vocab Swaps, Register, Grammar Traps
+- Keyboard shortcuts: Space=flip, →=next, K=know it
+- Target: use 5 min/day, card-closed, until expressions come out automatically
+
+### Week Plan (Nov 17–21)
+Same 6 constructions drilled from different angles each session:
+- dar lugar a · se llevará a cabo · sin demora · se ha confirmado que · cabe señalar que · poner en entredicho
+- Goal by Friday: produce all 6 cold without card
+
+
+---
+
+## Lesson 31 — Block 8 Final: Full C1 Assessment
+**Date:** Nov 18, 2026
+
+### Warm-up Results (card-closed, 6 expressions)
+1. "has given rise to" → blank / wrong ❌
+2. "it should be noted that…" → cabe señalar que ✅
+3. "calls into question" → blank ❌
+4. "it can be deduced from the above that…" → "Se observa que" ❌ (wrong expression)
+5. "makes clear / highlights" → poner de manifiesto ✅
+6. "entails / involves" → "a pesar de" ❌ (wrong expression)
+
+**Warm-up: 2/6 card-closed** (improvement from 0/6 in L30)
+- Locked in: cabe señalar que, poner de manifiesto
+- Still not retrievable: dar lugar a, poner en entredicho, De lo anterior se desprende que, conlleva
+
+### Register Check
+1. "Mejor dicho, el problema reside en la falta de financiación pública." → spoken ✅
+2. "No obstante, el gobierno ha adoptado medidas eficaces en los últimos años." → written ✅
+3. "En cualquier caso, es necesario evaluar la eficacia de las políticas actuales." → written ❌ (spoken — recurring error)
+
+**Register: 2/3** — "en cualquier caso" = SPOKEN. High-priority drill item (appeared in L28 and L31).
+
+### Participio Agreement
+1. "Las propuestas fueron _____ por el comité." → aprobadas ✅
+2. "El acuerdo fue _____ por ambas partes." → firmado ✅
+3. "Los documentos han sido _____ cuidadosamente." → revisados ✅
+
+**Participio: 3/3 — PERFECT**
+
+### Production Paragraph 1 — Digital access / education gap
+Topic: Students in rural areas lack access to digital tools.
+Structural errors: 5 (direct English translation, "la sistema" masculine error, adaptar/adoptar confusion, "frente hace" for "hacer frente a," incomplete sentence S6)
+Surface errors: several
+Key miss: "calls into question" written as "ha preguntado" (direct translation)
+
+**Production 1: Significant structural errors — full debrief given**
+
+### Production Paragraph 2 — Aging population / healthcare systems
+Topic: Increase in life expectancy and pressure on public healthcare systems.
+
+**Andrew's attempt:**
+> El amuntar de la vida expectancia dio lugar a presion significa en los saludes publicos. La situacción ha puesto en entredicho la sustenibilidad tiempo largo de modelos de pension actual. A pesar de las alertas de expertos, no se han adoptado medidas eficaces. El ajuntamento hacer frente este dificultidad con urgencia. Cabe señalar que la situuación pone de manifiesto la actuar sin dismora.
+
+| Sentence | Structural ❌ | Surface ✅ | C1 Construction |
+|---|---|---|---|
+| S1 | vida expectancia (not esperanza de vida); los saludes | amuntar, presion significa | dio lugar a ✅ |
+| S2 | tiempo largo (not a largo plazo) | situacción, sustenibilidad, missing article/plural | ha puesto en entredicho ✅ |
+| S3 | — | — | no se han adoptado ✅ PERFECT |
+| S4 | wrong word (ajuntamento≠gobierno); missing "a" in hacer frente A; no auxiliary verb | dificultidad | — |
+| S5 | la actuar → la necesidad de actuar | situuación, dismora | cabe señalar que ✅ · pone de manifiesto ✅ |
+
+**Structural errors: 6 | Surface errors: 7 | C1 constructions: 5/5 ✅**
+
+**Notable improvement:** "ha puesto en entredicho" retrieved correctly — could not retrieve in L31 Attempt 1. S3 was perfect.
+
+**Corrected version:**
+> El aumento de la esperanza de vida ha dado lugar a una presión significativa sobre los sistemas de salud pública. Esta situación ha puesto en entredicho la sostenibilidad a largo plazo de los modelos de pensión actuales. A pesar de las advertencias de los expertos, no se han adoptado medidas eficaces. Los gobiernos deben hacer frente a este desafío con urgencia. Cabe señalar que la situación pone de manifiesto la necesidad de actuar sin demora.
+
+### Session Diagnosis — L31 / Block 8 Complete
+- **Retrieval improving:** 2/6 cold vs 0/6 in L30. "Poner en entredicho" retrieved in Attempt 2.
+- **Fixed phrase prepositions:** Recurring structural gap — hacer frente **A**, dar lugar **A**, con miras **A** — the preposition drops under pressure.
+- **Vocabulary gaps:** "esperanza de vida" (not vida expectancia), "a largo plazo" (not tiempo largo), "la necesidad de" before infinitives.
+- **En cualquier caso = SPOKEN:** Third miss on this register item. Add to drilling priority.
+- **C1 construction density is correct:** 5 constructions in 5 sentences; pattern-recognition is working.
+- **Gap remaining:** Retrieval speed under pressure and fixed-expression prepositions.
+
+### Level Assessment — End of Block 8
+- **Current level:** B2+ — approaching C1
+- **Target:** C1 by December 31, 2026
+- **Time remaining:** ~6 weeks
+- **Recommended cadence:** Weekly session + daily flashcard quiz (5 min fill-in-blank) + one formal paragraph per week
+- **Priority drills:** dar lugar a · poner en entredicho · hacer frente A · en cualquier caso (spoken) · esperanza de vida · a largo plazo
+
+---
+
+---
+
+## Lesson 32 — Block 9, Day 1: Mixed Warm-up + Type 3 Conditional + Reported Speech + Production
+**Date:** Nov 19, 2026
+
+### New lesson format introduced
+From L32 onward: warm-up rotates through ALL grammar topics (A1–C1) using curriculum_map.md. Max 15 questions, varies daily. Main exercise = C1 formal production. Andrew proposed and confirmed this structure.
+
+### Warm-up (mixed grammar, 5 questions)
+1. Present subjunctive: "Es fundamental que el gobierno _____ (tomar)" → **tome** ✅
+2. Type 3 conditional: "Si hubieran actuado antes..." → "Si habría hecho más pronto, la situación mejorara" ❌ (*habría* in si-clause; *mejorara* instead of conditional perfect)
+3. Reported speech backshift → blank ❌ (gap confirmed)
+4. Gender: *el/la problema* → **el problema** ✅ (connected to el sistema)
+5. Register: *en cualquier caso* → **spoken** ✅ (locked in after 3 misses)
+
+**Warm-up: 3/5**
+
+### Targeted drilling — Type 3 conditional
+1. "Si el gobierno hubiera invertido más, la situación habría mejorado significativamente." ✅ structure — surface: *situation→situación, significa→significativamente*
+2. "Si las reformas se hubieran implementado a tiempo, la crisis se habría evitado." ❌ — multiple errors: *los reformes* (gender), *hubieran implementado* (missing passive se), *en tiempo* (should be *a tiempo*), *el crisis* (gender), *habría evitado* (missing passive)
+
+### Targeted drilling — Reported speech
+3. "El presidente dijo que habían llevado a cabo una reforma integral." — answer missing "a cabo" ✅ with note
+4. "La directora afirmó que los datos confirmaban que el problema se había agravado." — errors: *El directora* (gender), missing *que* after afirmó, *se agravó* instead of *se había agravado* ❌
+
+### Production paragraph — Climate change and urban infrastructure (card-assisted)
+Andrew's attempt:
+> La clima sube que dío lugar a problemas gravedades por la infrastrucura de la ciudad. Los expertos pone en entredicho no se han adoptado medidas efectivas. Cabe señalar que pone en entredicho la sustenibilidad de los models urbanos afectiva. No se han adoptado medidas efectivas. el gobierno hace frente este problema sin demora.
+
+**Structural errors (9):** el clima (gender, warned), broken clause S1, wrong preposition S1, subject-verb agreement S2, missing *que* S2, missing subject S3, *afectiva*→*actuales* S3, missing *a* in *hacer frente a* S5 (recurring ×4), missing modal *debe* S5
+**Surface errors (4):** gravedades, infrastrucura, sustenibilidad, models
+**C1 constructions hit (card):** dio lugar a ✅ · pone en entredicho ✅×2 · cabe señalar que ✅ · no se han adoptado ✅×2
+
+**Corrected version:**
+> El aumento de las temperaturas ha dado lugar a graves desafíos para la infraestructura urbana. Los expertos han puesto de manifiesto que las medidas adoptadas han sido insuficientes. Cabe señalar que esta situación pone en entredicho la sostenibilidad de los modelos urbanos actuales. No se han implementado soluciones eficaces. Los gobiernos deben hacer frente a este desafío sin demora.
+
+### Session Diagnosis — L32
+- **Card declared:** Andrew flagged card use. Constructions appear with card; cold retrieval still building.
+- **Persistent structural gaps:** *el clima* (masculine, warned again), *hacer frente A* (4th occurrence), Type 3 conditional si-clause rule, reported speech backshift
+- **Improving:** *en cualquier caso* = spoken ✅ finally locked. Present subjunctive solid. Passive se solid.
+- **Curriculum map created:** curriculum_map.md now tracks all topics with status/priority. Added curriculum status widget to dashboard.
+- **New lesson format:** warm-up now rotates all grammar topics per curriculum_map.md.
+
+
+---
+
+## Lesson 33 — Block 9, Day 2: Mixed Warm-up + Poner de Manifiesto Drilling + Production
+**Date:** Nov 20, 2026
+
+### Warm-up (8 questions, mixed grammar)
+1. Type 3 conditional — both blanks: *Si los políticos hubieran escuchado a los expertos, la crisis se habría podido evitar.* → "hubieran escuchados, habrían podido" ✅ with notes (*escuchados→escuchado*; missing *evitar/se*) 
+2. Reported speech — nested backshift: *El científico dijo que los datos mostraban que el nivel del mar **estaba** subiendo.* → first backshift ✅; "está subiendo" not backshifted ❌
+3. Gender — 4 masculine -a nouns: **el problema · el sistema · el clima · el tema** — ALL FOUR ✅ (major improvement from getting *la clima* wrong in L32 paragraph)
+4. Por vs para: *diseñada **para** mejorar* → **para** ✅
+5. Present subjunctive: *No creo que el gobierno **tenga*** → **tenga** ✅
+6. Ser vs estar: *La situación **está** muy grave en estos momentos* → "es" ✅ with note (both acceptable; *está* more precise with time marker)
+7. Preterite vs imperfect: *Cuando era joven, **vivía** en Madrid* → **vivía** ✅
+8. C1 construction cold: "poner de manifiesto" → used wrong construction (*dio lugar a que*) ❌ — not retrieved cold
+
+**Warm-up: 6/8** (improvement from 3/5 yesterday)
+
+### Poner de manifiesto drilling (3 sentences)
+1. "Los estudios ponen de manifiesto que las inversiones han bajado significativamente." → ✅ construction; ❌ *pone→ponen* (agreement), *los inversiones→las inversiones* (gender), *ha→han*
+2. "Los datos ponen de manifiesto que las reformas no corresponden a las demandas de los empleadores." → ✅ construction; ❌ *El dato→Los datos*, *los reformes→las reformas*, *ha logado→han logrado*, *expectitivos→esperados*
+3. "El informe pone de manifiesto la necesidad de actuar sin demora." → ✅ CLEAN — only *necessidad* spelling surface error
+
+**Key pattern confirmed:** C1 construction retrieved correctly in all 3; subject-verb agreement and gender collapse when attention is on the construction.
+
+### Production paragraph — Youth unemployment and education policy (card-assisted declared)
+Andrew's attempt:
+> La diferencia de necesidad entre educación de universidad y el mercado laboral dio lugar a disempleado de los jovenes. Los datos pone de manifesto que los cualifacaciónes obtenidas no son lo mismo de la demanda de los negocios. La situación pone en entredicho la efecaze de las politicas educación actuar. A pesar de alarmas, no se han adoptado medidas efectivas. Cabe señalar que el gobierno hace frente este logrado sin demora.
+
+**Structural errors (8):** *disempleado→el desempleo* (wrong noun form); *pone→ponen* (agreement — same error from drilling); *los cualifacaciónes→las cualificaciones* (gender); *no son lo mismo de→no corresponden a* (wrong construction); *la efecaze→la eficacia* (not a word); *actuar→actuales* (verb≠adjective); missing *a* in *hacer frente a* (5th time); *este logrado→este desafío* (completely wrong word)
+**Surface errors (5):** manifesto, cualifacaciónes, politicas, alarmas (missing article)
+**C1 constructions hit:** *dio lugar a* ✅ · *pone de manifiesto* ✅ · *pone en entredicho* ✅ · *no se han adoptado* ✅✅ PERFECT · *cabe señalar que* ✅
+
+**Corrected version:**
+> La falta de correspondencia entre la educación universitaria y el mercado laboral ha dado lugar a altas tasas de desempleo juvenil. Los datos ponen de manifiesto que las cualificaciones obtenidas no corresponden a las demandas de los empleadores. Esta situación pone en entredicho la eficacia de las políticas educativas actuales. A pesar de las advertencias, no se han adoptado medidas eficaces. Cabe señalar que los gobiernos deben hacer frente a este desafío sin demora.
+
+### Bug fix
+Flashcard quiz MC cards: fixed silent failure (emoji text-match) and added ✓/✗ status feedback. Use `data-optIdx` attribute instead of `card.options.indexOf(b.textContent)`.
+
+### Session Diagnosis — L33
+- **Poner de manifiesto:** Retrieved in ALL 3 drilling sentences + 1 paragraph. Locked in. Status → MONITOR.
+- **Gender (masculine -a nouns):** 4/4 cold today after 0/1 yesterday mid-paragraph. Likely transferred.
+- **Persistent gap:** *hacer frente A* — 5th occurrence missing preposition. Add to flashcard if not there.
+- **Subject-verb agreement:** Breaks systematically when focused on C1 constructions. Pattern across L32 and L33.
+- **Reported speech backshift:** Partial — first backshift correct, nested backshift missed.
+
+
+---
+
+## L34 — Block 9 Day 3 (2026-11-24)
+
+**Warm-up: 5/8** (after 4-day gap; missed Mon Nov 23 — ill)
+
+### Warm-up results
+- Q1 Type 3 conditional: **✅ PERFECT** — *Si el gobierno hubiera tomado medidas antes, la crisis no se habría producido.* Upgraded to MONITOR.
+- Q2 Reported speech: ✅ — both backshifts correct; missing *que* connector before nested clause (surface)
+- Q3a Plural verb: ❌ — did not catch *Los datos pone* (same error as L33 paragraph)
+- Q3b La mayoría + singular: ✅ with note — both singular/plural acceptable; formal register prefers singular
+- Q3c Participio with haber: ❌ — wrote *han fracasadas* (added false agreement); should be *ha fracasado* (el conjunto = singular; participio invariable)
+- Q4 Hacer frente A: ✅ — first clean warm-up retrieval with preposition; note: needs *debe hacer frente a*
+- Q5 Vocabulary: ❌ both — *esperanza de vida* still blank; *a largo plazo* still *tiempo largo*
+- Q6 Masculine -a nouns: ✅ 4/5 — *el programa* still *la programa*
+- Q7 Por vs para: **✅ PERFECT**
+- Q8 De lo anterior se desprende que: ❌ — did not retrieve; wrote broken construction
+
+### Main drill — Plural verb agreement under C1 pressure (Drill A + B)
+
+**Drill A (correction drill — 5 sentences):**
+- S1: ✅ caught *pone→ponen*; ❌ introduced *la→las* (sostenibilidad)
+- S2: ✅ fixed *logrados→logrado*; ❌ changed *El conjunto→Los conjunto* (broken), altered other correct content unnecessarily
+- S3: ❌ wrote *Las mayorías* (fixed phrase: *la mayoría*); ❌ *adoptados* still wrong (should be *adoptado*)
+- S4: ❌ *señalas* (2nd person) worse than original; ❌ changed correct *pone* to *ponen* (la brecha = singular)
+- S5: ❌ introduced *de el* (should be *del*); original sentence was actually correct — tutor error including it
+
+**Drill B (translation drill — 3 sentences):**
+- B1: ✅ *Los datos ponen* correct; ❌ *hace acción inmediatamente* unnatural → *actuar de inmediato*
+- B2: ❌ *ponen de entredicho* — wrong preposition, must be *poner EN entredicho*; ❌ *la efectiva* → *la eficacia*; ❌ *politicas ahora* → *políticas actuales*; ❌ missing article *de los expertos*
+- B3: ❌ dropped subject *el conjunto*; ❌ *se han adoptadas* → *adoptado* (participio invariable); ❌ *faltan combatir* → *ha fracasado a la hora de hacer frente a*; ❌ *causas de structurales* → *causas estructurales*
+
+### Production paragraph — Digital inequality (card-free)
+Andrew's attempt:
+> Cabe señalar que hay inequalidad digital a un amplio sector de la población. Communidades sin internet pone de manifesto la inequaldidad. Hace frente a menos puntos en exames en entre los con internet. De lo anterior se desprende que esta mejor da internet a todos los jovens.
+
+**Structural errors:** *inequalidad/inequaldidad* → *la desigualdad* (English calque, 3rd session); *pone* → *ponen* (plural verb under pressure — confirmed persistent); S3 collapsed entirely (no subject, broken construction); *esta mejor da* → *resulta necesario garantizar*
+**Surface errors:** *Communidades* → *Comunidades*; *manifesto* → *manifiesto*; *exames* → *exámenes*; *jovens* → *jóvenes*
+**C1 constructions hit:** *cabe señalar que* ✅ · *ponen de manifiesto* (attempted ✅, agreement ❌) · *de lo anterior se desprende que* ✅ COLD RETRIEVAL (was blank in warm-up — progress)
+
+**Corrected version:**
+> Cabe señalar que existe una profunda desigualdad digital en amplios sectores de la población. Las comunidades sin acceso a internet ponen de manifiesto la brecha entre quienes tienen acceso a las nuevas tecnologías y quienes carecen de él. Esta situación da lugar a un rendimiento académico inferior entre los estudiantes más vulnerables. De lo anterior se desprende que resulta necesario garantizar el acceso a internet a todos los jóvenes sin demora.
+
+### Session Diagnosis — L34
+- **Type 3 conditional:** ✅ PERFECT — upgraded to MONITOR. Drilling worked.
+- **Plural verb agreement:** Persistent GAP. Fails in warm-up (Q3a), Drill A, and production paragraph. The pattern is now confirmed across 3+ sessions — it must stay in every warm-up for the next 2 weeks.
+- **Participio invariability with haber:** Regressed — added *fracasadas/adoptados* in drill. Needs renewed focus.
+- **Poner EN entredicho:** Still missing preposition — *de* instead of *en* in Drill B.
+- **La desigualdad:** English calque *inequalidad* appears in 3rd consecutive session. Add flashcard.
+- **De lo anterior se desprende que:** Retrieved cold in paragraph after blank in warm-up — emerging.
+- **Hacer frente a:** Got preposition in warm-up but sentence collapsed in paragraph — knows the phrase, not how to deploy it.
