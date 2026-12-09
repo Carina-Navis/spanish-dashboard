@@ -2391,3 +2391,45 @@ Required constructions: poner en entredicho ✅ (FIRST CORRECT USE IN PRODUCTION
 - De lo anterior se desprende que: still MEDIUM — missing 'r' in *desprende* (new sub-error)
 - Participio invariability with haber: 5/5 ✅ in drilling but still failing in warm-up under pressure — keep HIGH
 
+---
+
+## L38 — Dec 9, 2026 (Wednesday)
+
+**Warm-up: 6.5/8**
+
+| Q | Topic | Result | Note |
+|---|---|---|---|
+| 1 | Plural verb agreement | ✅ | *son* correct for *Los efectos del cambio climático* |
+| 2 | Se llevó a cabo (tense + number) | ✅ | *se llevaron a cabo* — FIRST TIME plural AND preterite both correct simultaneously |
+| 3 | Con miras a + infinitive | ❌ | Wrote *mejorará* (future indicative) — still failing to use infinitive after *con miras a* |
+| 4 | Poner EN entredicho | ✅ | Chose *en* from options — correct |
+| 5 | Participio invariability | ✅ | Caught *aprobadas → aprobado* (invariable with *haber*) |
+| 6 | Haya vs ha (subjunctive trigger) | ✅ | *haya resuelto* after *no creo que* — correct |
+| 7 | De lo anterior se desprende que (spelling) | ✅ | Caught *despende → desprende* (r present) |
+| 8 | Type 3 conditional (both blanks) | Partial ✅ | *hubieran tomado* ✅ correct; *se habrían producido* ❌ → needs *habrían producido* (auxiliary mismatch with reflexive) |
+
+**Drilling: con miras a + infinitive — 4/4 ✅** All four infinitives correct: *reducir, garantizar, evitar, alcanzar*.
+
+**Production paragraph — topic: la brecha digital y el acceso a la educación**
+Required constructions: poner en entredicho ✅ (2nd production win), con miras a implementar ✅ (**FIRST CORRECT IN PRODUCTION** — immediately after drilling), De lo anterior se desprende que ✅ (with r)
+
+| Error | Type | Correction |
+|---|---|---|
+| *portales* (probably) | ✅ note | Likely meant *portátiles* (laptops); *portal* = website entrance |
+| *los clases* | ❌ Gender | *las clases* — *clase* is feminine |
+| *el brecha digital* | ❌ Gender | *la brecha digital* — *brecha* is feminine |
+| *de la comunidades* | ❌ Number | *de las comunidades* — plural article |
+| *utilizo* | ❌ Tense/person | *ha utilizado* — present perfect, 3rd person singular |
+| *mejor condiciones* | ❌ Comparative plural | *mejores condiciones* — before plural noun |
+| *que controle* (after se desprende que) | ❌ Structural | *se desprende que* requires indicative; use *es necesario controlar* |
+| *para integra* | ❌ Infinitive | *para integrar* — infinitive ending missing |
+| *hace egual* | ❌ Infinitive + spelling | *hacer igual* or *igualar* — infinitive needed; *egual → igual* |
+
+**Curriculum map changes:**
+- Con miras a + infinitive: BREAKTHROUGH — 4/4 ✅ drilling, FIRST production win; still failing cold warm-up (Q3: *mejorará*); move to MEDIUM (consolidating)
+- Poner en entredicho: 2nd production win; still failing warm-up cold recall — keep HIGH, note trajectory
+- Se llevó/llevaron a cabo: Q2 genuine improvement — plural AND preterite correct together for first time; keep HIGH, note progress
+- De lo anterior se desprende que: ✅ warm-up and production — spelling with r correct; downgrade to MONITOR
+- **New pattern: gender agreement breakdown in production** — el/la confusion for feminine nouns (*el brecha, los clases, la comunidades*) under free writing pressure; add as GAP
+- **New pattern: subjunctive after indicative trigger** — *que controle* after *se desprende que* (needs indicative); add as HIGH
+

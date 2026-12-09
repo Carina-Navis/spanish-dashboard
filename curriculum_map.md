@@ -1,5 +1,5 @@
 # Spanish Curriculum Map — Andrew
-*Last updated: 2026-12-08 (L37)*
+*Last updated: 2026-12-09 (L38)*
 *Purpose: Track all grammar/vocabulary topics across Blocks 1–8 for warm-up rotation.*
 *Status: STRONG = retrieves correctly under pressure | GAP = known error pattern | UNTESTED = not yet assessed cold | MONITOR = was correct but needs re-checking*
 
@@ -11,7 +11,7 @@
 |---|---|---|---|
 | Present tense conjugation | STRONG | L32 (implicit) | No errors seen |
 | Ser vs estar | MONITOR | — | Not yet tested cold in sessions; B1 diagnostic showed some confusion |
-| Gender agreement (general) | MONITOR | L31 | Mostly correct; occasional slip |
+| Gender agreement (general) | GAP | L38 | L38 production: *el brecha, los clases, la comunidades* — systematic el/la confusion for feminine nouns under free writing pressure; upgrade to GAP |
 | Masculine nouns in -a | MONITOR | L34 | 4/5 warm-up L34 (*el programa* still wrong); improving |
 | Plural formation | STRONG | — | No errors |
 | Adjective agreement | MONITOR | L31 | *significativa* written as *significa* (verb form) |
@@ -73,15 +73,15 @@
 | Construction | Status | Last Tested | Notes |
 |---|---|---|---|
 | dar lugar a | MONITOR | L32 | Retrieved warm-up but as *dio* (tense); construction known |
-| poner en entredicho | GAP | L37 | Wrote *de* in L37 warm-up Q3; ✅ first correct use in production L37 — keep HIGH, production win noted |
+| poner en entredicho | GAP | L38 | Wrote *de* in L37 Q3; warm-up L38 Q4 ✅ (from options); 2nd production win L38 — still GAP in cold recall, keep HIGH |
 | cabe señalar que | STRONG | L32 | Consistently retrieved cold |
 | poner de manifiesto | MONITOR | L34 | Retrieved cold in L34 paragraph; drilled ×4 in L33; still misspelled occasionally |
-| De lo anterior se desprende que | MONITOR | L37 | Retrieved L35 Rd 2; L37 Q6 error: wrote *se despende* (missing 'r') — keep MEDIUM; sub-error: drop the 'r' |
+| De lo anterior se desprende que | MONITOR | L38 | ✅ L38 warm-up Q7 (spotted *despende→desprende*) + L38 production correct — downgrade to MONITOR |
 | conlleva | MONITOR | L32 | Retrieved after prompt; blank cold |
 | hacer frente a | MONITOR | L35 | Preposition *a* retrieved correctly in L35; upgraded from GAP — continue rotating |
-| se llevó a cabo / se llevará a cabo | GAP | L37 | Tense + number errors: singular for plural subject L37 Q2 (*Las reformas → se llevaron*); *con miras a* still needs infinitive |
+| se llevó a cabo / se llevará a cabo | GAP | L38 | L38 Q2 ✅ — first time plural AND preterite both correct together (*se llevaron a cabo*); still GAP overall; keep HIGH, note progress |
 | sin demora | MONITOR | L29 | Appeared in para; not recently drilled cold |
-| con miras a | GAP | L37 | Failed L36 production (*dan* instead of *dar*) + L37 Q8 (*reduzca* instead of *reducir*) — always infinitive; move to HIGH |
+| con miras a | GAP→MEDIUM | L38 | 4/4 ✅ drilling L38; ✅ FIRST production win (*con miras a implementar*) L38; still failed warm-up Q3 (*mejorará*) — consolidating; move to MEDIUM |
 | en consecuencia | MONITOR | — | Not recently drilled cold |
 
 ---
@@ -107,16 +107,17 @@
 ## Rotation Priority (next 3 sessions)
 
 **HIGH — drill every session:**
-- Plural verb agreement under production pressure (recurring: Las ecologistas *llevó* → *llevaron* L37 para; los números *continua* → *continúan*)
-- Participio invariability with haber (5/5 ✅ in drilling L37 but still failing in warm-up: *presentada* instead of *presentado*)
-- Poner EN entredicho — *en* not *de* (failed L37 Q3; ✅ first correct use in production L37!)
-- Se llevó a cabo: tense + number agreement — past time marker → preterite; plural subject → plural verb (*se llevaron*)
+- Plural verb agreement under production pressure (recurring in free writing; L38 production: *los clases, la comunidades*)
+- Gender agreement (el/la) in free production — L38: *el brecha, los clases, la comunidades* — NEW GAP
+- Subjunctive after indicative trigger — L38: *se desprende que controle* → needs indicative (*es necesario controlar*) — NEW HIGH
+- Participio invariability with haber (failing in warm-up; *presentada→presentado*; drilling ✅)
+- Poner EN entredicho — *en* not *de* (still failing cold recall; 2nd production win L38 — consolidating)
+- Se llevó a cabo: tense + number agreement — L38 Q2 ✅ first simultaneous correct; keep rotating
 - *Haya* without trigger — systematic error; use *habrá* (future perfect) or *ha* (present perfect indicative)
-- *Más peor* — double comparative (L36 production); *peor* is already comparative
-- *Con miras a* + infinitive — NEVER conjugated verb (failed L36 para + L37 Q8: *reduzca* instead of *reducir*)
 
 **MEDIUM — rotate every 2–3 sessions:**
-- De lo anterior se desprende que (sub-error: *se despende* missing 'r' in L37 Q6; keep at MEDIUM)
+- *Con miras a* + infinitive — 4/4 drilling ✅, FIRST production win L38; still failed warm-up cold Q3 (*mejorará*); consolidating
+- De lo anterior se desprende que — ✅ warm-up and production L38; downgraded to MEDIUM
 - Reported speech pluperfect backshift
 - la desigualdad spelling
 - le→se pronoun rule
