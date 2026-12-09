@@ -2266,3 +2266,128 @@ Andrew's attempt:
 - **La desigualdad:** English calque *inequalidad* appears in 3rd consecutive session. Add flashcard.
 - **De lo anterior se desprende que:** Retrieved cold in paragraph after blank in warm-up — emerging.
 - **Hacer frente a:** Got preposition in warm-up but sentence collapsed in paragraph — knows the phrase, not how to deploy it.
+
+---
+
+## L35 — Dec 4, 2026 (Friday) — Refresher Recall Drill
+
+**Type:** Light refresher after 9-day gap. No production paragraph.
+**Score:** 5.5/10
+
+| Q | Topic | Result | Note |
+|---|---|---|---|
+| 1 | Plural verb agreement | ❌ | *pone* → *ponen*; Los datos = plural |
+| 2 | Esperanza de vida | ✅ | Retained after flashcard drilling |
+| 3 | Participio invariability + collective noun agreement | ❌ | Said "correct"; two errors: *han* → *ha* (el conjunto = singular); *logrados* → *logrado* (participio never agrees with haber) |
+| 4 | A largo plazo | ✅ | Retained after flashcard drilling |
+| 5 | Type 3 conditional | ✅ | *si hubiera actuado… no se habría producido* — holding at MONITOR |
+| 6 | La desigualdad (spelling) | ❌ | Wrote *desgualdad* (missing 'i') — knows the word, drops the 'i' |
+| 7 | Poner en entredicho (identify correct use) | ✅ | Correctly identified singular verb with *la mayoría* |
+| 8 | De lo anterior se desprende que | ❌ | Wrote *a lo anterior de que…* — phrase still not in memory |
+| 9 | Hacer frente a (preposition) | ✅ | Upgraded from GAP to MONITOR |
+| 10 | Reported speech backshift | Partial | *mostraban* ✅ (present → imperfect); *empeoraba* ❌ (*ha empeorado* → *había empeorado*, not imperfect) |
+
+**Curriculum map changes:**
+- esperanza de vida: GAP → MONITOR (retrieved)
+- a largo plazo: GAP → MONITOR (retrieved)
+- hacer frente a: GAP → MONITOR (preposition correct)
+- la desigualdad: stays GAP (spelling error — dropping 'i')
+- Rotation priority updated: plural verb + participio + de lo anterior se desprende que + desigualdad spelling + pluperfect backshift = HIGH next session
+
+
+### L35 Round 2 — Dec 4, 2026
+
+**Score:** 7.5/10 (improvement from Rd 1)
+
+| Q | Topic | Result | Note |
+|---|---|---|---|
+| 1 | Plural verb agreement (la mayoría de) | ✅ note | *resolvieron* acceptable; formal register prefers *resolvió* (singular with *la mayoría*) |
+| 2 | Passive participio agreement | ❌ | Original was correct (*adoptadas* ✅); Andrew changed to *adoptar* (infinitive — wrong) |
+| 3 | De lo anterior se desprende que | ✅ | Retrieved from memory — upgrade from blank in Rd 1 |
+| 4 | Participio invariability + collective noun agreement | ✅ | Correctly caught *reveladós*; kept *ha* singular |
+| 5 | Reported speech pluperfect backshift | ✅ | *había tomado* — fixed from Rd 1 Q10 error |
+| 6 | La desigualdad spelling | ✅ | Correct: d-e-s-i-g-u-a-l-d-a-d |
+| 7 | Se llevó a cabo tense | ❌ | Wrote *se lleva a cabo* (present) with *el año pasado* — must be *se llevó a cabo* (preterite) |
+| 8 | Type 3 conditional (identify correct use) | ❌ | Original was correct (*habría* singular with *el conflicto*); Andrew changed to *habrían* (plural — wrong) |
+| 9 | Esperanza de vida | ✅ | Retained |
+| 10 | Poner EN entredicho + hacer frente A | 0.5 | *hacer frente a* ✅; wrote *poner DE entredicho* ❌ — preposition error persists |
+
+**New pattern flagged:** incorrectly "correcting" sentences that are already correct (Q2, Q8) — introducing errors through over-confidence in spotting mistakes.
+
+**Curriculum map changes after Rd 2:**
+- De lo anterior se desprende que: HIGH → MEDIUM (retrieved in Rd 2)
+- Reported speech pluperfect: improved — MEDIUM for 2 more sessions
+- La desigualdad spelling: fixed — MEDIUM for 2 more sessions
+- Poner en entredicho: back to GAP/HIGH (wrote *de* again)
+- Se llevó a cabo: GAP/HIGH (tense error)
+- Over-correcting correct sentences: new HIGH priority note
+
+
+---
+
+## L36 — Dec 7, 2026 (Monday)
+
+**Homework review:** Teacher's compound tense exercise. Core gap: *haya* (present perfect subjunctive) used without subjunctive trigger across 6/10 answers. Future perfect (*habrá*) and present perfect indicative (*ha*) confused with subjunctive form.
+
+**Warm-up: 4/8**
+
+| Q | Topic | Result | Note |
+|---|---|---|---|
+| 1 | Plural verb agreement | ✅ | *ponen* correct |
+| 2 | Participio invariability + collective noun | Partial | Caught *producidos→producido* ✅; dropped plural *propuestas→propuesta* ❌ |
+| 3 | Poner EN entredicho | ✅ | Correct preposition |
+| 4 | Se llevó a cabo (tense) | ❌ | Wrote *se lleva* (present) with *el mes pasado* — same error as L35 Rd 2 |
+| 5 | Haya vs subjunctive trigger | ✅ | Chose subjunctive after *no creo que* correctly |
+| 6 | De lo anterior se desprende que | ❌ | Wrote *a* instead of *De* at start |
+| 7 | Reported speech backshift + ser/estar | ❌ | *había* (singular) for plural subject; *estaba grave* instead of *era grave* |
+| 8 | Future perfect (habrá) | ❌ | Wrote *haya implementado* — homework error still active |
+
+**Drilling: se llevó a cabo — 4/4 ✅** All tenses correct with time markers.
+
+**Production paragraph — topic: desigualdad económica y educación**
+Required constructions: poner en entredicho ❌ (missing — used poner de manifiesto), se llevará a cabo ✅, De lo anterior se desprende que ✅
+Errors: *más peor* (double comparative), *se llevará a cabo las condiciones* (number agreement), *en la forma de dinero* (English calque), *con miras a dan* (needs infinitive), subjunctive after *se desprende que* (needs indicative)
+
+---
+
+## L37 — Dec 8, 2026 (Tuesday)
+
+**Notes session:** Present perfect subjunctive examples with English translations. 5 examples provided covering key triggers: *ojalá*, *no creo que*, *es posible que*, *espero que*, *es una lástima que*.
+
+**Warm-up: 5/8**
+
+| Q | Topic | Result | Note |
+|---|---|---|---|
+| 1 | Present subjunctive after es necesario que | ✅ | *implemente* correct |
+| 2 | Se llevó a cabo (tense + number) | ❌ | Wrote *se llevó* (singular) for plural subject *Las reformas educativas* — needs *se llevaron* |
+| 3 | Poner EN entredicho | ❌ | Wrote *de* again — persistent preposition error |
+| 4 | Plural verb agreement (hacen frente) | ✅ | *hacen* correct for plural subject |
+| 5 | Future perfect (habrán desarrollado) | ✅ | Correct — habrán not haya |
+| 6 | De lo anterior se desprende que | ❌ | Wrote *se despende* — missing 'r' from desprende |
+| 7 | Participio invariability with haber | ❌ | *ha presentada* → should be *ha presentado* (invariable -o); also *el gobierno* = singular so *ha* not *han* |
+| 8 | Con miras a + infinitive | ❌ | Wrote *reduzca* (subjunctive) instead of *reducir* (infinitive) |
+
+**Drilling: participio invariability with haber — 5/5 ✅** Correct in isolation across all irregular participios.
+
+**Production paragraph — topic: cambio climático**
+Required constructions: poner en entredicho ✅ (FIRST CORRECT USE IN PRODUCTION!), se llevó/llevaron a cabo ✅ (present), De lo anterior se desprende que ❌ (missing *que*)
+
+| Error | Type | Correction |
+|---|---|---|
+| *son subir los oceana* | ❌ Structural | *incluyen la subida del nivel del mar* — ser+infinitive impossible |
+| *las especias de peces* | ❌ Wrong word | *las especies* = species; *las especias* = spices |
+| *los oceana* | ❌ Gender | *los océanos* |
+| *muere las especies* | ❌ SVA | *mueren las especies* |
+| *los poblaciones* | ❌ Gender | *las poblaciones* (feminine) |
+| *Las ecologistas llevó* | ❌ SVA | *Las ecologistas llevaron* |
+| *los numeros continua* | ❌ SVA | *los números continúan* |
+| *se desprende una resolution* | ❌ Structural | *se desprende **que** una solución* — mandatory *que* missing |
+| *pone en entredicho* | ✅ WIN | First correct preposition in free production |
+
+**Curriculum map changes:**
+- Poner en entredicho: still GAP in warm-up (wrote *de* Q3), but ✅ in production — keep HIGH, note production win
+- Se llevó a cabo: still GAP — number agreement also failing (singular for plural subject)
+- Con miras a + infinitive: HIGH confirmed (failed Q8, failed L36 production)
+- De lo anterior se desprende que: still MEDIUM — missing 'r' in *desprende* (new sub-error)
+- Participio invariability with haber: 5/5 ✅ in drilling but still failing in warm-up under pressure — keep HIGH
+

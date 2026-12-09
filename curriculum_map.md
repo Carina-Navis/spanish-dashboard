@@ -1,5 +1,5 @@
 # Spanish Curriculum Map — Andrew
-*Last updated: 2026-11-24 (L34)*
+*Last updated: 2026-12-08 (L37)*
 *Purpose: Track all grammar/vocabulary topics across Blocks 1–8 for warm-up rotation.*
 *Status: STRONG = retrieves correctly under pressure | GAP = known error pattern | UNTESTED = not yet assessed cold | MONITOR = was correct but needs re-checking*
 
@@ -73,15 +73,15 @@
 | Construction | Status | Last Tested | Notes |
 |---|---|---|---|
 | dar lugar a | MONITOR | L32 | Retrieved warm-up but as *dio* (tense); construction known |
-| poner en entredicho | MONITOR | L32 | Blank cold, retrieved after prompt; used correctly in L31 para |
+| poner en entredicho | GAP | L37 | Wrote *de* in L37 warm-up Q3; ✅ first correct use in production L37 — keep HIGH, production win noted |
 | cabe señalar que | STRONG | L32 | Consistently retrieved cold |
 | poner de manifiesto | MONITOR | L34 | Retrieved cold in L34 paragraph; drilled ×4 in L33; still misspelled occasionally |
-| De lo anterior se desprende que | MONITOR | L34 | Retrieved cold in L34 paragraph — progress; still blank in warm-up |
+| De lo anterior se desprende que | MONITOR | L37 | Retrieved L35 Rd 2; L37 Q6 error: wrote *se despende* (missing 'r') — keep MEDIUM; sub-error: drop the 'r' |
 | conlleva | MONITOR | L32 | Retrieved after prompt; blank cold |
-| hacer frente a | GAP | L32 | Dropped preposition *a* in L31; confused with *poner de manifiesto* |
-| se llevó a cabo / se llevará a cabo | GAP | L29 | Missing required *a* — recurring |
+| hacer frente a | MONITOR | L35 | Preposition *a* retrieved correctly in L35; upgraded from GAP — continue rotating |
+| se llevó a cabo / se llevará a cabo | GAP | L37 | Tense + number errors: singular for plural subject L37 Q2 (*Las reformas → se llevaron*); *con miras a* still needs infinitive |
 | sin demora | MONITOR | L29 | Appeared in para; not recently drilled cold |
-| con miras a | UNTESTED | — | Not yet tested cold |
+| con miras a | GAP | L37 | Failed L36 production (*dan* instead of *dar*) + L37 Q8 (*reduzca* instead of *reducir*) — always infinitive; move to HIGH |
 | en consecuencia | MONITOR | — | Not recently drilled cold |
 
 ---
@@ -90,9 +90,9 @@
 
 | Item | Status | Last Tested | Notes |
 |---|---|---|---|
-| esperanza de vida | GAP | L34 | Still blank — English calque *vida expectancia* recurring |
-| a largo plazo | GAP | L34 | Still writing *tiempo largo* (English calque) — 3+ sessions |
-| la desigualdad | GAP | L34 | Writing *inequalidad/inequaldidad* (English calque) — 3+ sessions; add to flashcards |
+| esperanza de vida | MONITOR | L35 | Retrieved correctly in L35 refresher — flashcard drilling effective; continue rotating |
+| a largo plazo | MONITOR | L35 | Retrieved correctly in L35 refresher — flashcard drilling effective; continue rotating |
+| la desigualdad | GAP | L35 | Spelling error in L35: *desgualdad* (missing 'i') — knows the right word but dropping the 'i'; keep in flashcards |
 | la necesidad de + infinitive | GAP | L31 | Dropped *necesidad de*; wrote *la actuar* |
 | el deterioro | MONITOR | L29 | Appeared in production |
 | las medidas eficaces | STRONG | L31 | Used correctly multiple times |
@@ -107,23 +107,28 @@
 ## Rotation Priority (next 3 sessions)
 
 **HIGH — drill every session:**
-- Plural verb agreement under production pressure (confirmed still failing L34)
-- Participio invariability with haber (added false agreement in L34 drills)
-- hacer frente A (preposition — sentence collapsed in L34 paragraph)
-- poner EN entredicho (wrote "poner de entredicho" in L34 Drill B)
-- esperanza de vida / a largo plazo / la desigualdad (English calques, 3+ sessions)
+- Plural verb agreement under production pressure (recurring: Las ecologistas *llevó* → *llevaron* L37 para; los números *continua* → *continúan*)
+- Participio invariability with haber (5/5 ✅ in drilling L37 but still failing in warm-up: *presentada* instead of *presentado*)
+- Poner EN entredicho — *en* not *de* (failed L37 Q3; ✅ first correct use in production L37!)
+- Se llevó a cabo: tense + number agreement — past time marker → preterite; plural subject → plural verb (*se llevaron*)
+- *Haya* without trigger — systematic error; use *habrá* (future perfect) or *ha* (present perfect indicative)
+- *Más peor* — double comparative (L36 production); *peor* is already comparative
+- *Con miras a* + infinitive — NEVER conjugated verb (failed L36 para + L37 Q8: *reduzca* instead of *reducir*)
 
 **MEDIUM — rotate every 2–3 sessions:**
-- Reported speech backshift (missing "que" connector)
-- De lo anterior se desprende que (retrieved in para but blank in warm-up)
+- De lo anterior se desprende que (sub-error: *se despende* missing 'r' in L37 Q6; keep at MEDIUM)
+- Reported speech pluperfect backshift
+- la desigualdad spelling
 - le→se pronoun rule
 - subjunctive after doubt/emotion
-- se llevó a cabo
 
 **MONITOR — include 1x per 3–5 sessions:**
-- Type 3 conditional (upgraded from GAP — ✅ L34)
+- Type 3 conditional (holding ✅ L35)
+- hacer frente A (upgraded from GAP — ✅ L35)
+- esperanza de vida (upgraded from GAP — ✅ L35)
+- a largo plazo (upgraded from GAP — ✅ L35)
 - ser vs estar
-- por vs para (perfect L34)
+- por vs para
 - preterite vs imperfect distinction
 - Type 2 conditional
 - relative clauses

@@ -284,6 +284,7 @@ header p { font-size: 0.78rem; opacity: 0.8; margin-top: 2px; }
     <div class="progress-track"><div class="progress-fill" id="studyFill" style="width:0%"></div></div>
     <div class="progress-known" id="studyKnown">0 known</div>
     <div class="progress-total" id="studyTotal">of 0</div>
+    <div id="studyRetired" style="font-size:0.72rem;color:#8e44ad;font-weight:700;white-space:nowrap;"></div>
   </div>
   <div class="main">
     <div class="card-counter" id="studyCounter"></div>
@@ -700,6 +701,23 @@ const ALL_CARDS = [
 {deck:'vocab-review',type:'flip',front:'to call into question',back:'poner en entredicho',sub:'C1 · formal · replaces "cuestionar" in academic contexts'},
 {deck:'vocab-review',type:'flip',front:'without delay',back:'sin demora',sub:'Also: sin dilación · appeared as error L29'},
 {deck:'vocab-review',type:'flip',front:'the policies (not the police!)',back:'las políticas',sub:'las policías = police officers (false cognate — L29 error)'},
+
+// --- GAP VOCABULARY (recurring English calques — L31–L34) ---
+{deck:'vocab-review',type:'flip',front:'inequality (NOT "inequalidad")',back:'la desigualdad',sub:'des-igual-dad · "inequalidad" does not exist in Spanish · L34 error ×3'},
+{deck:'vocab-review',type:'flip',front:'life expectancy (NOT "vida expectancia")',back:'la esperanza de vida',sub:'English calque — recurring blank since L31'},
+{deck:'vocab-review',type:'flip',front:'in the long term (NOT "tiempo largo")',back:'a largo plazo',sub:'"a" is mandatory · a corto plazo = in the short term · L31–L34 error'},
+
+// --- IRREGULAR PAST PARTICIPLES ---
+{deck:'vocab-review',type:'flip',front:'past participle of: ver',back:'visto',sub:'he visto / fue visto · never "vido"'},
+{deck:'vocab-review',type:'flip',front:'past participle of: decir',back:'dicho',sub:'ha dicho / fue dicho · never "decido"'},
+{deck:'vocab-review',type:'flip',front:'past participle of: poner',back:'puesto',sub:'han puesto / fue puesto · also: supuesto, compuesto'},
+{deck:'vocab-review',type:'flip',front:'past participle of: hacer',back:'hecho',sub:'ha hecho / fue hecho · also: deshecho, satisfecho'},
+{deck:'vocab-review',type:'flip',front:'past participle of: romper',back:'roto',sub:'han roto / fue roto · never "rompido"'},
+{deck:'vocab-review',type:'flip',front:'past participle of: traer',back:'traído',sub:'ha traído · accent required on the i'},
+{deck:'vocab-review',type:'flip',front:'past participle of: leer',back:'leído',sub:'ha leído · accent required on the i'},
+{deck:'vocab-review',type:'flip',front:'past participle of: volver',back:'vuelto',sub:'ha vuelto / fue vuelto · also: devuelto, revuelto'},
+{deck:'vocab-review',type:'flip',front:'past participle of: escribir',back:'escrito',sub:'ha escrito / fue escrito · never "escribido"'},
+{deck:'vocab-review',type:'flip',front:'past participle of: abrir',back:'abierto',sub:'ha abierto / fue abierto · also: cubierto (cubrir), descubierto'},
 ];
 
 // =====================================================================
@@ -726,6 +744,30 @@ function saveKnown() {
   try { localStorage.setItem(LS_KEY, JSON.stringify([...knownSet])); } catch(e){}
 }
 loadKnown();
+
+// ---- MASTERY TRACKING (5 correct = retired from study rotation) ----
+const LS_MASTERY_KEY = 'spanishFlash_mastery_v1';
+let masteryMap = {}; // { cardIndex: correctCount }
+const MASTERY_THRESHOLD = 5;
+function loadMastery() {
+  try { const d = localStorage.getItem(LS_MASTERY_KEY); if(d) masteryMap = JSON.parse(d); } catch(e){}
+}
+function saveMastery() {
+  try { localStorage.setItem(LS_MASTERY_KEY, JSON.stringify(masteryMap)); } catch(e){}
+}
+function getMasteryCount(globalIdx) { return masteryMap[globalIdx] || 0; }
+function isRetired(globalIdx) { return getMasteryCount(globalIdx) >= MASTERY_THRESHOLD; }
+function incrementMastery(globalIdx) {
+  masteryMap[globalIdx] = (masteryMap[globalIdx] || 0) + 1;
+  saveMastery();
+  // Auto-add to known when retired
+  if(isRetired(globalIdx)) { knownSet.add(globalIdx); saveKnown(); }
+}
+function resetMastery(globalIdx) { masteryMap[globalIdx] = 0; saveMastery(); }
+function getRetiredInDeck(cards) {
+  return cards.filter((_,i) => isRetired(ALL_CARDS.indexOf(cards[i]))).length;
+}
+loadMastery();
 
 // Quiz state
 let quizCards = [];
@@ -808,7 +850,11 @@ function showStudyCard() {
   }
 
   const card = studyCards[studyCurrent];
-  document.getElementById('studyCounter').textContent=`Card ${studyCurrent+1} of ${studyCards.length}`;
+  const _mc = getMasteryCount(ALL_CARDS.indexOf(card));
+  const _ms = isRetired(ALL_CARDS.indexOf(card))
+    ? ' · 🏆 Mastered!'
+    : _mc > 0 ? ` · ${_mc}/${MASTERY_THRESHOLD} ✓` : '';
+  document.getElementById('studyCounter').textContent=`Card ${studyCurrent+1} of ${studyCards.length}${_ms}`;
 
   // Reset flip
   scene.classList.remove('flipped');
@@ -884,22 +930,29 @@ function flipCard(){
 }
 
 function markKnow(){
-  knownSet.add(getStudyCardIndex()); saveKnown();
+  const idx=getStudyCardIndex();
+  incrementMastery(idx);
+  knownSet.add(idx); saveKnown();
   studyCurrent=(studyCurrent+1)%studyCards.length;
   isFlipped=false; showStudyCard();
 }
 function markLearn(){
-  knownSet.delete(getStudyCardIndex()); saveKnown();
+  const idx=getStudyCardIndex();
+  resetMastery(idx);
+  knownSet.delete(idx); saveKnown();
   studyCurrent=(studyCurrent+1)%studyCards.length;
   isFlipped=false; showStudyCard();
 }
 function markKnowMC(){
-  if(mcAnswered){ knownSet.add(ALL_CARDS.indexOf(studyCards[studyCurrent])); saveKnown(); }
+  const idx=ALL_CARDS.indexOf(studyCards[studyCurrent]);
+  if(mcAnswered){ incrementMastery(idx); knownSet.add(idx); saveKnown(); }
   studyCurrent=(studyCurrent+1)%studyCards.length;
   mcAnswered=false; showStudyCard();
 }
 function markLearnMC(){
-  knownSet.delete(ALL_CARDS.indexOf(studyCards[studyCurrent])); saveKnown();
+  const idx=ALL_CARDS.indexOf(studyCards[studyCurrent]);
+  resetMastery(idx);
+  knownSet.delete(idx); saveKnown();
   studyCurrent=(studyCurrent+1)%studyCards.length;
   mcAnswered=false; showStudyCard();
 }
@@ -921,17 +974,25 @@ function shuffleDeck(){
   studyCurrent=0; isFlipped=false; mcAnswered=false; showStudyCard();
 }
 function resetKnown(){
-  // Reset only current deck
-  studyCards.forEach(c=>knownSet.delete(ALL_CARDS.indexOf(c)));
-  saveKnown(); studyCurrent=0; isFlipped=false; mcAnswered=false; showStudyCard();
+  // Reset known + mastery for current deck
+  studyCards.forEach(c=>{
+    const idx=ALL_CARDS.indexOf(c);
+    knownSet.delete(idx);
+    masteryMap[idx]=0;
+  });
+  saveKnown(); saveMastery();
+  studyCurrent=0; isFlipped=false; mcAnswered=false; showStudyCard();
 }
 
 function updateStudyProgress(){
   const total=studyCards.length;
   const k=studyCards.filter((_,i)=>knownSet.has(ALL_CARDS.indexOf(studyCards[i]))).length;
+  const retired=getRetiredInDeck(studyCards);
   document.getElementById('studyFill').style.width=(total?k/total*100:0)+'%';
   document.getElementById('studyKnown').textContent=k+' known';
   document.getElementById('studyTotal').textContent='of '+total;
+  const retEl=document.getElementById('studyRetired');
+  if(retEl) retEl.textContent = retired > 0 ? `🏆 ${retired} mastered` : '';
 }
 
 // =====================================================================
@@ -999,6 +1060,7 @@ function showQuizCard(){
     opts.forEach(o=>{
       const btn=document.createElement('button');
       btn.className='mc-opt'; btn.textContent=o.text;
+      btn.dataset.optIdx=String(o.idx);
       btn.onclick=()=>quizSelectMC(card,o.idx,btn,wrap);
       wrap.appendChild(btn);
     });
@@ -1016,10 +1078,9 @@ function quizSelectMC(card,chosen,clickedBtn,wrap){
   if(quizMCAnswered) return;
   quizMCAnswered=true;
   const isCorrect=(chosen===card.correct);
-  wrap.querySelectorAll('.mc-opt').forEach((b,i)=>{
+  wrap.querySelectorAll('.mc-opt').forEach((b)=>{
     b.disabled=true;
-    // find which option index this button corresponds to — use text match
-    const optIdx=card.options.indexOf(b.textContent);
+    const optIdx=parseInt(b.dataset.optIdx);
     if(optIdx===card.correct) b.classList.add('correct');
     else if(b===clickedBtn && !isCorrect) b.classList.add('wrong');
   });
@@ -1027,8 +1088,12 @@ function quizSelectMC(card,chosen,clickedBtn,wrap){
   if(isCorrect) quizScore.correct++; else quizScore.wrong++;
   updateQuizScoreBar();
 
-  // Show sub info
+  // Show status + answer info
   const answerWrap=document.getElementById('quizAnswerWrap');
+  const statusEl=document.getElementById('quizAnswerStatus');
+  statusEl.innerHTML=isCorrect
+    ?'<div class="quiz-status-ok">✓ Correct!</div>'
+    :'<div class="quiz-status-bad">✗ The answer was:</div>';
   document.getElementById('quizAnswer').style.display='block';
   document.getElementById('quizAnswer').textContent=card.back;
   const tEl=document.getElementById('quizAnswerTranslation');
@@ -1037,11 +1102,11 @@ function quizSelectMC(card,chosen,clickedBtn,wrap){
   const sEl=document.getElementById('quizAnswerSub');
   sEl.style.display=card.sub?'block':'none';
   sEl.textContent=card.sub||'';
-  document.getElementById('quizSelfRate').style.display='none';
+  const _sr=document.getElementById('quizSelfRate'); if(_sr) _sr.style.display='none';
   answerWrap.style.display='block';
 
   // Auto-advance after a beat
-  setTimeout(()=>{quizCurrent++; showQuizCard();},1600);
+  setTimeout(()=>{quizCurrent++; showQuizCard();},isCorrect?1500:2400);
 }
 
 // ---- FILL-IN-BLANK ----
