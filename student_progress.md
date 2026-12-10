@@ -2433,3 +2433,49 @@ Required constructions: poner en entredicho ✅ (2nd production win), con miras 
 - **New pattern: gender agreement breakdown in production** — el/la confusion for feminine nouns (*el brecha, los clases, la comunidades*) under free writing pressure; add as GAP
 - **New pattern: subjunctive after indicative trigger** — *que controle* after *se desprende que* (needs indicative); add as HIGH
 
+
+---
+
+## L39 — Dec 10, 2026 (Thursday)
+
+**Dashboard maintenance:** Skill Breakdown, Curriculum Status and Vocabulary Review List refreshed with L34–L38 evidence (were last updated Nov 20). New row added: Agreement Accuracy. **Listening test run skipped** — chosen clip (19-minute lecture) had no transcript, so questions could not be verified. Plan: mock exam listening uses a clip with a transcript (e.g., a TED/TEDx talk); candidate used for test: none yet.
+
+**Plan agreed with Andrew:** Mock C1 exam Dec 28–31 (timed writing on unseen topic, reading comprehension, cold grammar accuracy test, listening clip with transcript). Speaking assessed externally. Goal: confidence for taking DELE C1 around mid-2027, with C2 as the longer-term target.
+
+**Warm-up: 5/8**
+
+| Q | Topic | Result | Note |
+|---|---|---|---|
+| 1 | Plural verb agreement | ✅ | *afectan* |
+| 2 | Gender (el/la/los/las) | ❌ 1/4 | *el crisis*, *la desigualdades* (gender right, number wrong), *la mapa*; only *el problema* correct |
+| 3 | Indicative after *se desprende que* | ✅ | *debe* |
+| 4 | Participio with haber | ❌ | *ha propuesto* ✅ but changed correct *han resuelto* to *ha resuelto* (over-correction, same pattern as L35) |
+| 5 | Poner EN entredicho (no options) | ✅ | FIRST correct cold recall |
+| 6 | Se llevaron a cabo | ❌ | Tense and number correct (*llevaron*), but *se* omitted |
+| 7 | Con miras a + reducir | ✅ | FIRST correct cold recall |
+| 8 | Ha / haya / habrá | ✅ | *habrá* |
+
+**Drilling: gender, 3/8.** Correct: la situación, el viaje, la ciudad. Errors: *la sistema, el tesis, la idioma, los responsabilidades, las temas*. Patterns: -ma words treated as feminine; -is words as masculine; plural article gets either gender or number wrong, never both. Method taught: decide gender on the singular first, then pluralize. 20 gender cards added to the Grammar Traps flashcard deck (-ma masculine, -is feminine, -ncia/-ción/-dad feminine, singular-then-plural).
+
+**Production paragraph — topic: la inteligencia artificial y el mercado laboral**
+Required constructions: poner en entredicho ✅ (3rd production win), con miras a + infinitive ✅ (*con miras a reformar*, 2nd production win), se llevó/llevaron a cabo ❌ (*si se hubiéramos llevado a cabo*)
+
+| Error | Type | Correction |
+|---|---|---|
+| *statisticas*, *implamentacion*, *technologia*, *pevente* | Spelling (English interference) | *estadísticas, implementación, tecnología, prevenir* |
+| *empiezan bajando* | ❌ Structure | *empiezan a bajar* |
+| *Este tendencia* | ❌ Gender | *Esta tendencia* |
+| *de inteligencia artificial* | Note | *de la inteligencia artificial* (article) |
+| *Si se hubiéramos llevado a cabo* | ❌ Structure | *Si se hubiera llevado a cabo* (se construction is third person; agrees with *la implementación*) |
+| *habríamos una crisis* | ❌ Structure | *habría habido una crisis* (impersonal haber, conditional perfect) |
+| *Las politicas debe ser formado* | ❌ Agreement | *Las políticas deben ser formuladas* (plural verb, participle agrees; *formular* not *formar*) |
+| *para pevente perdidos de trabajadores* | ❌ Structure | *para prevenir la pérdida de empleos* (infinitive after para; noun *pérdida*) |
+
+**Curriculum map changes:**
+- Poner en entredicho: first correct cold recall (warm-up Q5) + 3rd production win — move GAP to MEDIUM
+- Con miras a + infinitive: first correct cold recall (warm-up Q7) + 2nd production win — MEDIUM, near MONITOR
+- Gender agreement: still GAP — 1/4 warm-up, 3/8 drilling; flashcards added
+- New: infinitive after *para* dropped in two lessons in a row (*para integra*, *para pevente*) — HIGH
+- New: se construction with a first person verb (*se hubiéramos*) — HIGH
+- New: passive ser + participle agreement with plural feminine subject (*deben ser formadas*) — add to monitoring
+- Se llevó a cabo: *se* omitted in warm-up Q6; keep HIGH

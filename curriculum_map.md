@@ -1,5 +1,5 @@
 # Spanish Curriculum Map — Andrew
-*Last updated: 2026-12-09 (L38)*
+*Last updated: 2026-12-10 (L39)*
 *Purpose: Track all grammar/vocabulary topics across Blocks 1–8 for warm-up rotation.*
 *Status: STRONG = retrieves correctly under pressure | GAP = known error pattern | UNTESTED = not yet assessed cold | MONITOR = was correct but needs re-checking*
 
@@ -11,7 +11,7 @@
 |---|---|---|---|
 | Present tense conjugation | STRONG | L32 (implicit) | No errors seen |
 | Ser vs estar | MONITOR | — | Not yet tested cold in sessions; B1 diagnostic showed some confusion |
-| Gender agreement (general) | GAP | L38 | L38 production: *el brecha, los clases, la comunidades* — systematic el/la confusion for feminine nouns under free writing pressure; upgrade to GAP |
+| Gender agreement (general) | GAP | L39 | L39: warm-up 1/4, drilling 3/8 (-ma words treated feminine, -is masculine, plural loses gender or number); 20 flashcards added. L38 production: *el brecha, los clases, la comunidades* — systematic el/la confusion for feminine nouns under free writing pressure; upgrade to GAP |
 | Masculine nouns in -a | MONITOR | L34 | 4/5 warm-up L34 (*el programa* still wrong); improving |
 | Plural formation | STRONG | — | No errors |
 | Adjective agreement | MONITOR | L31 | *significativa* written as *significa* (verb form) |
@@ -73,15 +73,15 @@
 | Construction | Status | Last Tested | Notes |
 |---|---|---|---|
 | dar lugar a | MONITOR | L32 | Retrieved warm-up but as *dio* (tense); construction known |
-| poner en entredicho | GAP | L38 | Wrote *de* in L37 Q3; warm-up L38 Q4 ✅ (from options); 2nd production win L38 — still GAP in cold recall, keep HIGH |
+| poner en entredicho | MONITOR | L39 | L39 warm-up Q5 ✅ COLD (no options); 3rd production win L39 (also L37, L38); earlier warm-up failures L37 Q3 — move GAP to MEDIUM |
 | cabe señalar que | STRONG | L32 | Consistently retrieved cold |
 | poner de manifiesto | MONITOR | L34 | Retrieved cold in L34 paragraph; drilled ×4 in L33; still misspelled occasionally |
 | De lo anterior se desprende que | MONITOR | L38 | ✅ L38 warm-up Q7 (spotted *despende→desprende*) + L38 production correct — downgrade to MONITOR |
 | conlleva | MONITOR | L32 | Retrieved after prompt; blank cold |
 | hacer frente a | MONITOR | L35 | Preposition *a* retrieved correctly in L35; upgraded from GAP — continue rotating |
-| se llevó a cabo / se llevará a cabo | GAP | L38 | L38 Q2 ✅ — first time plural AND preterite both correct together (*se llevaron a cabo*); still GAP overall; keep HIGH, note progress |
+| se llevó a cabo / se llevará a cabo | GAP | L39 | L39 warm-up Q6: tense + plural ✅ but *se* omitted (*llevaron*); L39 production: *si se hubiéramos llevado* (se + first person clash); L38 Q2 ✅; keep HIGH |
 | sin demora | MONITOR | L29 | Appeared in para; not recently drilled cold |
-| con miras a | GAP→MEDIUM | L38 | 4/4 ✅ drilling L38; ✅ FIRST production win (*con miras a implementar*) L38; still failed warm-up Q3 (*mejorará*) — consolidating; move to MEDIUM |
+| con miras a | MONITOR | L39 | L39 warm-up Q7 ✅ COLD (*reducir*); L39 production ✅ (*con miras a reformar*); also L38 production ✅ — 2 production wins + 1 cold win; near MONITOR |
 | en consecuencia | MONITOR | — | Not recently drilled cold |
 
 ---
@@ -108,15 +108,18 @@
 
 **HIGH — drill every session:**
 - Plural verb agreement under production pressure (recurring in free writing; L38 production: *los clases, la comunidades*)
-- Gender agreement (el/la) in free production — L38: *el brecha, los clases, la comunidades* — NEW GAP
+- Gender agreement (el/la): L39 warm-up 1/4, drilling 3/8 — rule: -ma masculine (*el sistema, idioma, tema, mapa*), -is feminine (*la crisis, tesis*); decide gender on the singular first, then pluralize. Flashcards added L39
+- Infinitive after *para* — dropped in two lessons in a row (*para integra* L38, *para pevente* L39) — NEW HIGH
+- *Se* constructions need a third-person verb — L39: *si se hubiéramos llevado* → *si se hubiera llevado*; also *habríamos una crisis* → *habría habido* — NEW HIGH
 - Subjunctive after indicative trigger — L38: *se desprende que controle* → needs indicative (*es necesario controlar*) — NEW HIGH
 - Participio invariability with haber (failing in warm-up; *presentada→presentado*; drilling ✅)
-- Poner EN entredicho — *en* not *de* (still failing cold recall; 2nd production win L38 — consolidating)
+- Over-correcting correct parts of a sentence (L35, L39 Q4: *han resuelto → ha*) — check the subject before changing a verb
 - Se llevó a cabo: tense + number agreement — L38 Q2 ✅ first simultaneous correct; keep rotating
 - *Haya* without trigger — systematic error; use *habrá* (future perfect) or *ha* (present perfect indicative)
 
 **MEDIUM — rotate every 2–3 sessions:**
-- *Con miras a* + infinitive — 4/4 drilling ✅, FIRST production win L38; still failed warm-up cold Q3 (*mejorará*); consolidating
+- Poner EN entredicho — ✅ cold recall L39 Q5; 3 production wins (L37–L39)
+- *Con miras a* + infinitive — ✅ cold recall L39 Q7; production wins L38, L39
 - De lo anterior se desprende que — ✅ warm-up and production L38; downgraded to MEDIUM
 - Reported speech pluperfect backshift
 - la desigualdad spelling
