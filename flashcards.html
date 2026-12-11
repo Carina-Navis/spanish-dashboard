@@ -748,6 +748,72 @@ const ALL_CARDS = [
 {deck:'grammar',type:'mc',front:'_____ desigualdades',options:['la','las'],correct:1,back:'las desigualdades',sub:'la desigualdad → las desigualdades · the article must be plural too (L39 error: "la desigualdades")',example:'"Las desigualdades sociales persisten."'},
 {deck:'grammar',type:'mc',front:'_____ temas',options:['las','los'],correct:1,back:'los temas',sub:'el tema → los temas · -ma words stay masculine in the plural',example:'"Los temas se trataron en la reunión."'},
 {deck:'grammar',type:'mc',front:'_____ problemas',options:['las','los'],correct:1,back:'los problemas',sub:'el problema → los problemas',example:'"Los problemas estructurales persisten."'},
+
+// ---- L40 SWEEP: POR vs PARA ----
+{deck:'grammar',type:'mc',front:'Which meaning takes PARA (not por)?',options:['reason or cause','exchange or price','destination, purpose or deadline'],correct:2,back:'destination, purpose or deadline',sub:'para = purpose, destination, deadline, recipient · por = cause, exchange, through, means · L40 sweep: 0/4',example:'"Trabajo para una empresa." / "Gracias por tu ayuda."'},
+{deck:'grammar',type:'mc',front:'"Trabajo _____ una empresa grande." (I work for a big company)',options:['por','para'],correct:1,back:'para',sub:'para = the employer/recipient you work for',example:'"Trabajo para una empresa grande."'},
+{deck:'grammar',type:'mc',front:'"Gracias _____ tu ayuda."',options:['por','para'],correct:0,back:'por',sub:'por = reason/cause of thanks',example:'"Gracias por tu ayuda."'},
+{deck:'grammar',type:'mc',front:'"Salgo _____ Barcelona mañana." (I leave for Barcelona)',options:['por','para'],correct:1,back:'para',sub:'para = destination/direction',example:'"Salgo para Barcelona mañana."'},
+{deck:'grammar',type:'mc',front:'"Fue elegido _____ unanimidad."',options:['por','para'],correct:0,back:'por',sub:'por unanimidad / por mayoría = fixed phrases with por',example:'"Fue elegido por unanimidad."'},
+{deck:'grammar',type:'mc',front:'"El informe es _____ el lunes." (deadline)',options:['por','para'],correct:1,back:'para',sub:'para + date = deadline',example:'"El informe es para el lunes."'},
+{deck:'grammar',type:'mc',front:'"Caminamos _____ el parque." (through the park)',options:['por','para'],correct:0,back:'por',sub:'por = through/along a place',example:'"Caminamos por el parque."'},
+{deck:'grammar',type:'mc',front:'"Estudia _____ ser médico." (in order to)',options:['por','para'],correct:1,back:'para',sub:'para + infinitive = in order to (purpose)',example:'"Estudia para ser médico."'},
+{deck:'grammar',type:'mc',front:'"Pagó 50 euros _____ el libro." (in exchange for)',options:['por','para'],correct:0,back:'por',sub:'por = exchange (price paid for something)',example:'"Pagó 50 euros por el libro."'},
+
+// ---- L40 SWEEP: CONDITIONALS (choose the type) ----
+{deck:'grammar',type:'mc',front:'Type 2 conditional (hypothetical NOW): si + ___',options:['present → future','imperfect subjunctive → conditional','pluperfect subjunctive → conditional perfect'],correct:1,back:'imperfect subjunctive → conditional',sub:'Type 1: si + present → future · Type 2: si + imperfect subj → conditional · Type 3: si + pluperfect subj → conditional perfect · L40 sweep: Type 1 0/2, Type 2 0/2',example:'"Si tuviera tiempo, viajaría."'},
+{deck:'grammar',type:'mc',front:'"Si mañana _____, nos quedaremos en casa." (Type 1)',options:['lloviera','llueve','hubiera llovido'],correct:1,back:'llueve',sub:'Type 1 = si + present (never future after si)',example:'"Si mañana llueve, nos quedaremos en casa."'},
+{deck:'grammar',type:'mc',front:'"Si yo _____ más tiempo, viajaría más." (Type 2)',options:['tengo','tuviera','hubiera tenido'],correct:1,back:'tuviera',sub:'Type 2 = si + imperfect subjunctive → conditional (hypothetical NOW)',example:'"Si yo tuviera más tiempo, viajaría más."'},
+{deck:'grammar',type:'mc',front:'"Si hubiéramos actuado antes, _____ la crisis." (Type 3)',options:['evitaríamos','habríamos evitado','evitamos'],correct:1,back:'habríamos evitado',sub:'Type 3 = si + pluperfect subjunctive → conditional perfect (past, impossible now)',example:'"Si hubiéramos actuado antes, habríamos evitado la crisis."'},
+{deck:'grammar',type:'mc',front:'"Si tuviera dinero, _____ una casa." (Type 2)',options:['compraré','compraría','habría comprado'],correct:1,back:'compraría',sub:'Type 2 result = conditional (compraría), not future',example:'"Si tuviera dinero, compraría una casa."'},
+
+// ---- L40 SWEEP: OBJECT PRONOUNS ----
+{deck:'grammar',type:'mc',front:'Which pronoun means "TO WHOM" (indirect object)?',options:['lo / la','le / les','se / me'],correct:1,back:'le / les',sub:'lo/la/los/las = WHAT (direct) · le/les = TO WHOM (indirect) · le/les + lo/la → se lo/se la · L40 sweep: mixed these up',example:'"Lo presentaron." / "Le escribí una carta." / "Se lo di."'},
+{deck:'grammar',type:'mc',front:'"Ellos presentaron el informe." Replace "el informe":',options:['Les presentaron','Lo presentaron','Le presentaron'],correct:1,back:'Lo presentaron',sub:'el informe = what is presented (direct, masculine singular) → lo',example:'"Ellos lo presentaron ayer."'},
+{deck:'grammar',type:'mc',front:'"Escribí una carta a mi jefa." Replace "a mi jefa":',options:['La escribí una carta','Le escribí una carta','Lo escribí una carta'],correct:1,back:'Le escribí una carta',sub:'a mi jefa = to whom (indirect) → le',example:'"Le escribí una carta a mi jefa."'},
+{deck:'grammar',type:'mc',front:'"Di el documento a la directora." Replace BOTH objects:',options:['Le lo di','Se lo di','Lo le di'],correct:1,back:'Se lo di',sub:'le/les before lo/la/los/las always becomes se',example:'"Se lo di."'},
+
+// ---- L40 SWEEP: INFINITIVE AFTER PARA / RELATIVE / REPORTED / PASSIVE ----
+{deck:'grammar',type:'mc',front:'"El gobierno aprobó leyes para _____ los derechos de los trabajadores."',options:['proteger','protege','proteja'],correct:0,back:'proteger',sub:'para + INFINITIVE (full -ar/-er/-ir ending, never conjugated)',example:'"El gobierno aprobó leyes para proteger los derechos de los trabajadores."'},
+{deck:'grammar',type:'mc',front:'"Las políticas deben ser formuladas para _____ la pérdida de empleos."',options:['previene','prevenir','prevenga'],correct:1,back:'prevenir',sub:'para + INFINITIVE · pérdida = noun (loss)',example:'"Se necesitan políticas para prevenir la pérdida de empleos."'},
+{deck:'grammar',type:'mc',front:'"El profesor _____ hablé ayer es muy exigente."',options:['que','con quien','a quien'],correct:1,back:'con quien',sub:'preposition + relative pronoun: con quien / con el que / con el cual',example:'"El profesor con quien hablé ayer es muy exigente."'},
+{deck:'grammar',type:'mc',front:'Reported speech: "Ayer firmamos el contrato." → "Dijo que el día anterior _____ el contrato."',options:['firmaron','habían firmado','han firmado'],correct:1,back:'habían firmado',sub:'preterite → pluperfect · ayer → el día anterior · mañana → al día siguiente · aquí → allí · future → conditional',example:'"Dijo que el día anterior habían firmado el contrato."'},
+{deck:'grammar',type:'mc',front:'Passive: "El comité aprobó las medidas." →',options:['El comité fue aprobado las medidas','Las medidas fueron aprobadas por el comité','Las medidas fue aprobado por el comité'],correct:1,back:'Las medidas fueron aprobadas por el comité',sub:'object becomes subject · ser agrees with it · participle agrees · agent with por',example:'"Las medidas fueron aprobadas por el comité."'},
+{deck:'grammar',type:'mc',front:'"El hecho de que los precios _____ preocupa a muchos."',options:['suba','suban','suben'],correct:1,back:'suban',sub:'el hecho de que + subjunctive · verb agrees with the plural subject (los precios)',example:'"El hecho de que los precios suban preocupa a muchos."'},
+
+// ---- L40 SWEEP: IRREGULAR FUTURE ----
+{deck:'vocab-review',type:'flip',front:'future (ellos): decir',back:'dirán',sub:'irregular stem dir- · never "decirán"/"dijan"',example:'"Ellos dirán la verdad."'},
+{deck:'vocab-review',type:'flip',front:'future (yo): hacer',back:'haré',sub:'irregular stem har- · never "hizé"/"haceré"',example:'"Yo haré el trabajo mañana."'},
+{deck:'vocab-review',type:'flip',front:'future (nosotros): poder',back:'podremos',sub:'irregular stem podr- · "podrán" = ellos',example:'"Nosotros podremos ir."'},
+{deck:'vocab-review',type:'flip',front:'future (tú): tener',back:'tendrás',sub:'irregular stem tendr-',example:'"Tú tendrás tiempo mañana."'},
+{deck:'vocab-review',type:'flip',front:'future (ella): saber',back:'sabrá',sub:'irregular stem sabr-',example:'"Ella sabrá la respuesta."'},
+{deck:'vocab-review',type:'flip',front:'future (yo): poner',back:'pondré',sub:'irregular stem pondr-',example:'"Yo pondré la mesa."'},
+{deck:'vocab-review',type:'flip',front:'future (nosotros): salir',back:'saldremos',sub:'irregular stem saldr-',example:'"Saldremos a las ocho."'},
+{deck:'vocab-review',type:'flip',front:'future (ellos): venir',back:'vendrán',sub:'irregular stem vendr-',example:'"Ellos vendrán mañana."'},
+{deck:'vocab-review',type:'flip',front:'future (yo): querer',back:'querré',sub:'irregular stem querr-',example:'"Yo querré hablar con ella."'},
+
+// ---- L40 SWEEP: IRREGULAR IMPERFECT ----
+{deck:'vocab-review',type:'flip',front:'imperfect (yo): ser',back:'era',sub:'ser is irregular in the imperfect · "sea" = subjunctive (wrong here)',example:'"Cuando yo era niño, vivía en Valencia."'},
+{deck:'vocab-review',type:'flip',front:'imperfect (nosotros): ser',back:'éramos',sub:'accent on the first e',example:'"Éramos muy jóvenes."'},
+{deck:'vocab-review',type:'flip',front:'imperfect (nosotros): ir',back:'íbamos',sub:'ir is irregular: iba, ibas, iba, íbamos, ibais, iban',example:'"Íbamos a la playa cada verano."'},
+{deck:'vocab-review',type:'flip',front:'imperfect (ellos): ver',back:'veían',sub:'ver keeps the e: veía, veías, veía, veíamos, veían · never "vían"',example:'"Ellos veían la televisión todas las noches."'},
+
+// ---- L40 SWEEP: IRREGULAR PRETERITE ----
+{deck:'vocab-review',type:'flip',front:'preterite (nosotros): venir',back:'vinimos',sub:'irregular stem vin- · "venimos" = present',example:'"Ayer vinimos a la reunión."'},
+{deck:'vocab-review',type:'flip',front:'preterite (él): hacer',back:'hizo',sub:'c → z before o · hice, hiciste, hizo',example:'"Ella hizo el trabajo."'},
+{deck:'vocab-review',type:'flip',front:'preterite (ella): poder',back:'pudo',sub:'irregular stem pud-',example:'"Ella pudo terminar a tiempo."'},
+{deck:'vocab-review',type:'flip',front:'preterite (yo): poner',back:'puse',sub:'irregular stem pus-',example:'"Yo puse el libro en la mesa."'},
+{deck:'vocab-review',type:'flip',front:'preterite (nosotros): estar',back:'estuvimos',sub:'irregular stem estuv-',example:'"Estuvimos en Madrid el año pasado."'},
+{deck:'vocab-review',type:'flip',front:'preterite (ellos): tener',back:'tuvieron',sub:'irregular stem tuv- · "tuvieron que salir" = they had to leave',example:'"Tuvieron que salir temprano."'},
+{deck:'vocab-review',type:'flip',front:'preterite (ellos): traer',back:'trajeron',sub:'stem traj- · no i in -eron (like dijeron)',example:'"Ellos trajeron los documentos."'},
+
+// ---- L40 SWEEP: CONNECTORS AND C1 VOCAB ----
+{deck:'vocab-review',type:'flip',front:'"that said" (spoken Spanish)',back:'dicho esto',sub:'NOT "que dicho" · also: eso sí',example:'"Dicho esto, te ayudaré."'},
+{deck:'vocab-review',type:'flip',front:'"in other words" (spoken Spanish)',back:'o sea',sub:'NOT "sea que" · also: es decir (written)',example:'"O sea, no está de acuerdo."'},
+{deck:'vocab-review',type:'flip',front:'"in any case"',back:'en cualquier caso',sub:'cualquier (no -e, no q) · spelling: cu-',example:'"En cualquier caso, la decisión es definitiva."'},
+{deck:'vocab-review',type:'flip',front:'"as a consequence" (connector)',back:'en consecuencia',sub:'connector, not "la consecuencia" · spelling: consecuencia (c, not q)',example:'"En consecuencia, se tomaron nuevas medidas."'},
+{deck:'vocab-review',type:'flip',front:'"the digital divide"',back:'la brecha digital',sub:'brecha is feminine · never "el divide"',example:'"La brecha digital afecta a las comunidades pobres."'},
+{deck:'vocab-review',type:'flip',front:'"the need to act" (noun + de + infinitive)',back:'la necesidad de actuar',sub:'noun + DE + infinitive · never "la actuar"',example:'"La necesidad de actuar con rapidez es evidente."'},
 ];
 
 // =====================================================================

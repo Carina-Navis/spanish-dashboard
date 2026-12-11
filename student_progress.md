@@ -5,6 +5,12 @@
 **Target level:** C1
 **Session limit:** 3 exercises per day (unless Andrew requests more). No more than 10 questions per exercise — I determine the count and vary it. Andrew decides how many exercises per session.
 
+**STANDING LESSON FORMAT (set by Andrew, Dec 11, 2026 — L40):** Every lesson opens with three separate parts, then drilling and production as usual:
+1. **Warm-up (about 5 questions):** easy items from topics Andrew has shown consistent knowledge of, or low-priority topics. A quick, genuine warm-up.
+2. **Focus (8 questions):** the current HIGH-priority list (his active gaps).
+3. **Refreshers (8 questions):** stalest topics from L1–L28 and everything else, chosen by oldest "Last Tested" date in curriculum_map.md.
+After every lesson: update "Last Tested" dates, move topics between STRONG / MONITOR / GAP, and decide for each gap whether it goes into the Focus list, the flashcards, or both. Andrew expects proficiency in everything up to C1, so nothing may go untested for more than about 2 weeks. Never let the Focus list crowd out refreshers.
+
 ---
 
 ## Diagnostic Results (2026-04-16)
@@ -2479,3 +2485,32 @@ Required constructions: poner en entredicho ✅ (3rd production win), con miras 
 - New: se construction with a first person verb (*se hubiéramos*) — HIGH
 - New: passive ser + participle agreement with plural feminine subject (*deben ser formadas*) — add to monitoring
 - Se llevó a cabo: *se* omitted in warm-up Q6; keep HIGH
+
+---
+
+## L40 — Dec 11, 2026 (Friday)
+
+**Andrew's feedback (important):** He pointed out that older topics (L1–L28: passive voice, si-clauses, future perfect, ser vs estar, etc.) were no longer being tested and he suspected gaps were developing. He was right: 20 of 64 tracked topics had no test date, and warm-ups had become entirely the HIGH list. Andrew requires proficiency in everything up to C1. **New standing lesson format from L41:** Warm-up (~5 easy) + Focus (8) + Refreshers (8). Dashboard and curriculum map must be updated after EVERY lesson with the latest evidence and any upgrade/downgrade. Promotion/exit rules are in curriculum_map.md.
+
+**Warm-up (old format): 4.5/8**
+| Q | Topic | Result | Note |
+|---|---|---|---|
+| 1 | Infinitive after *para* | ❌ | *proteje* → *proteger* (3rd lesson in a row: *integra, pevente, proteje*) |
+| 2 | Gender | ✅ 4/4 | *la hipótesis, el idioma, las responsabilidades, los programas* |
+| 3 | Se llevaron a cabo | ✅ | with *se* |
+| 4 | Se + third person; haber impersonal | ✅ | *hubiera aprobado, habría habido* |
+| 5 | Plural agreement + participle | ❌ | *deben* ✅; *formulado* → *formuladas* |
+| 6 | Spot the error | ❌ | Sentence was correct; Andrew changed it to *el ministerio han publicado… ponen* (3rd over-correction) |
+| 7 | Indicative after *se desprende que* | ✅ | *son* |
+| 8 | Cold recall | Half | (a) wrote *llevar a cabo* instead of *con miras a mejorar*; (b) *ponen en entredicho* ✅ |
+
+**Sweep (24 questions, 52 parts, all cold): 25/52 (48%)**
+- Holding ✅: ser vs estar, reflexive verbs, present perfect, pluperfect, subjunctive after doubt/impersonal (*escuchemos*; *tangan* spelling slip), imperfect subjunctive after a trigger (*actuara*), *le → se* (*Se lo di*, upgraded from GAP), *deberías*, *sin demora*, *dar lugar a*, *conlleva*, *en cualquier caso* (spelled *qualquiere*).
+- Broken: por vs para 0/4 (all reversed); Type 1 conditional 0/2 (*lluvia*, *quedaríamos*); Type 2 conditional 0/2 (used Type 3 pattern); irregular future 1/4 (*dijan, hize, podrán*); imperfect 1/3 (*sea, vían*); irregular preterite 3/4 (*venimos*); direct/indirect pronouns (*Les presentaron*; *la escribí*); passive rewrite (*El comité fue aprobado las medidas*); relative pronoun after preposition (joined with *y*); reported speech tenses (*firmaron/presentaron* instead of *habían firmado/presentarían*; time words ✅); nominalization blank (*la necesidad de actuar*); *suba* → *suban*; modals (*tenía que salir pronto* → *Tuvieron que salir temprano*); spoken connectors 1/3; *la consequencia* → *en consecuencia*; *el divide digital* → *la brecha digital*.
+- Dashboard error found: *por vs para* and *preterite vs imperfect* had been listed as Strong without recent evidence. Corrected.
+
+**Actions taken:** 51 flashcards added (por vs para, conditionals, pronouns, infinitive after *para*, relative pronoun, reported speech, passive, irregular future/imperfect/preterite, connectors, vocabulary). Curriculum map re-baselined (32 topics updated) with a new Focus list of 8 and a Refresher queue. Dashboard skill bars re-measured from sweep evidence; Curriculum Status, vocabulary list, lesson log and roadmap updated.
+
+**Focus list for L41 (8):** 1) Agreement: subject-verb and participle; 2) Infinitive after prepositions/nouns; 3) Por vs para; 4) Conditionals: choose the type; 5) Direct vs indirect pronouns; 6) Reported speech tense changes; 7) Passive voice and *se* constructions; 8) Gender.
+
+**Pending:** Listening test run with a clip that has a transcript (TED/TEDx). Mock C1 exam Dec 28–31. Production paragraph was not done in L40 (sweep replaced it).
